@@ -1,47 +1,63 @@
 {
- "updated": "2026-11-27T20:00:06+00:00",
+ "updated": "2026-11-28T18:59:03+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 9,
-  "jobicy": 32,
-  "himalayas": 1,
+  "arbeitnow": 8,
+  "jobicy": 30,
+  "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
   {
-   "title": "YouTube & Podcast Growth Marketer - Remote (LATAM) #LL1",
-   "company": "Elevate Teams",
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonair",
-   "url": "https://himalayas.app/companies/elevate-teams/jobs/youtube-podcast-growth-marketer-remote-latam-ll1?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-27T18:55:08+00:00"
+   "title": "Stage - Assistant(e) Studio et Collection PAP (H/F)",
+   "company": "Sezane 3",
+   "location": "Paris, France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/sezane-3/stage-assistante-studio-et-collection-pap-h-f-paris-176347",
+   "source": "Arbeitnow",
+   "posted": "2026-11-28T17:20:08+00:00"
   },
   {
-   "title": "CTO Cofounder - PreSeed PropTech Berlin",
-   "company": "Founders Factory",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/founders-factory/cto-cofounder-preseed-proptech-berlin-467923",
-   "source": "Arbeitnow",
-   "posted": "2026-11-27T09:40:18+00:00"
+   "title": "Senior/Staff AI Research Engineer",
+   "company": "Hume AI",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/164707-senior-staff-ai-research-engineer",
+   "source": "Jobicy",
+   "posted": "2026-11-28T15:11:07+00:00"
   },
   {
-   "title": "AI software Engineer - Project Tricorder",
-   "company": "Founders Factory",
-   "location": "Bristol/London/UK",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/founders-factory/ai-software-engineer-project-tricorder-london-136479",
-   "source": "Arbeitnow",
-   "posted": "2026-11-27T09:40:18+00:00"
+   "title": "Event Coordinator - Berne",
+   "company": "Fever",
+   "location": "Germany",
+   "url": "https://jobicy.com/jobs/164698-event-coordinator-berne",
+   "source": "Jobicy",
+   "posted": "2026-11-28T14:45:20+00:00"
   },
   {
-   "title": "Fractional Chief Medical Officer - Tricorder Systems",
-   "company": "Founders Factory",
-   "location": "Bristol/London/UK",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/founders-factory/fractional-chief-medical-officer-tricorder-systems-london-475535",
+   "title": "Strategic Project Lead - Speech & Audio AI (London)",
+   "company": "Appen",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/157678-strategic-project-lead-speech-audio-ai-london",
+   "source": "Jobicy",
+   "posted": "2026-11-28T03:55:14+00:00"
+  },
+  {
+   "title": "Full-Stack Engineer (Frontend Leaning) - Studio",
+   "company": "Elevenlabs",
+   "location": "Bulgaria, Poland, UK, USA",
+   "url": "https://jobicy.com/jobs/157529-full-stack-engineer-frontend-leaning-studio",
+   "source": "Jobicy",
+   "posted": "2026-11-28T03:25:38+00:00"
+  },
+  {
+   "title": "Founding UI/UX Artist, Unannounced Game",
+   "company": "Supercell",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-117449",
    "source": "Arbeitnow",
-   "posted": "2026-11-27T09:40:18+00:00"
+   "posted": "2026-11-27T21:40:13+00:00"
   },
   {
    "title": "AppSec Engineer",
@@ -276,68 +292,12 @@
    "posted": "2026-11-22T11:52:44+00:00"
   },
   {
-   "title": "Crux - Video and Audio QA - French (France)",
-   "company": "Welo Global",
-   "location": "France",
-   "url": "https://jobicy.com/jobs/163823-crux-video-and-audio-qa-french-france",
-   "source": "Jobicy",
-   "posted": "2026-11-22T05:58:55+00:00"
-  },
-  {
-   "title": "Andromeda Delta - Audio Transcription QA Turkish (Turkey)",
-   "company": "Welo Global",
-   "location": "Türkiye",
-   "url": "https://jobicy.com/jobs/163820-andromeda-delta-audio-transcription-qa-turkish-turkey",
-   "source": "Jobicy",
-   "posted": "2026-11-22T05:58:39+00:00"
-  },
-  {
    "title": "General Manager, Communication, Media, Entertainment and Technology",
    "company": "Toptal",
    "location": "UK",
    "url": "https://jobicy.com/jobs/163812-general-manager-communication-media-entertainment-and-technology",
    "source": "Jobicy",
    "posted": "2026-11-22T05:56:42+00:00"
-  },
-  {
-   "title": "Staff Full Stack Engineer",
-   "company": "Mattermost",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/156287-staff-full-stack-engineer",
-   "source": "Jobicy",
-   "posted": "2026-11-22T03:50:25+00:00"
-  },
-  {
-   "title": "Senior Technical Account Manager (Federal)",
-   "company": "Mattermost",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/156283-senior-technical-account-manager-federal",
-   "source": "Jobicy",
-   "posted": "2026-11-22T03:50:23+00:00"
-  },
-  {
-   "title": "Senior Product Manager - Audiobooks Format Foundations",
-   "company": "Spotify",
-   "location": "Sweden, UK",
-   "url": "https://jobicy.com/jobs/156179-senior-product-manager-audiobooks-format-foundations",
-   "source": "Jobicy",
-   "posted": "2026-11-21T03:20:36+00:00"
-  },
-  {
-   "title": "Senior User Acquisition Manager, Paid Social Ads",
-   "company": "Ruby Labs",
-   "location": "Europe",
-   "url": "https://jobicy.com/jobs/156150-senior-user-acquisition-manager-paid-social-ads",
-   "source": "Jobicy",
-   "posted": "2026-11-21T03:15:09+00:00"
-  },
-  {
-   "title": "User Acquisition Manager (Meta & SnapChat)",
-   "company": "Ruby Labs",
-   "location": "Europe, Türkiye",
-   "url": "https://jobicy.com/jobs/150980-user-acquisition-manager-meta-snapchat",
-   "source": "Jobicy",
-   "posted": "2026-11-21T03:00:15+00:00"
   }
  ]
 }
