@@ -1,16 +1,96 @@
 {
- "updated": "2026-11-28T18:59:03+00:00",
+ "updated": "2026-11-29T19:21:01+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 8,
-  "jobicy": 30,
+  "arbeitnow": 4,
+  "jobicy": 33,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
+  {
+   "title": "Senior Producer",
+   "company": "Scopely",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/164881-senior-producer",
+   "source": "Jobicy",
+   "posted": "2026-11-29T11:25:07+00:00"
+  },
+  {
+   "title": "Sterrennacht Catalan - Audio Transcription Generalist",
+   "company": "Welo Global",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/164877-sterrennacht-catalan-audio-transcription-generalist",
+   "source": "Jobicy",
+   "posted": "2026-11-29T10:57:03+00:00"
+  },
+  {
+   "title": "Sterrennacht Catalan - Audio Transcription Adjudicator",
+   "company": "Welo Global",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/164876-sterrennacht-catalan-audio-transcription-adjudicator",
+   "source": "Jobicy",
+   "posted": "2026-11-29T10:57:01+00:00"
+  },
+  {
+   "title": "Creative Strategist & Producer (Meta Ads)",
+   "company": "Nous",
+   "location": "Nous HQ",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nous/creative-strategist-producer-meta-ads-london-49522",
+   "source": "Arbeitnow",
+   "posted": "2026-11-29T06:40:26+00:00"
+  },
+  {
+   "title": "Event Coordinator - Magdeburg",
+   "company": "Fever",
+   "location": "Germany",
+   "url": "https://jobicy.com/jobs/164787-event-coordinator-magdeburg",
+   "source": "Jobicy",
+   "posted": "2026-11-29T05:55:49+00:00"
+  },
+  {
+   "title": "Event Coordinator - Karlsruhe",
+   "company": "Fever",
+   "location": "Germany",
+   "url": "https://jobicy.com/jobs/164783-event-coordinator-karlsruhe",
+   "source": "Jobicy",
+   "posted": "2026-11-29T05:55:23+00:00"
+  },
+  {
+   "title": "Event Coordinator - Hannover",
+   "company": "Fever",
+   "location": "Germany",
+   "url": "https://jobicy.com/jobs/164778-event-coordinator-hannover",
+   "source": "Jobicy",
+   "posted": "2026-11-29T05:54:55+00:00"
+  },
+  {
+   "title": "Event Coordinator - Graz",
+   "company": "Fever",
+   "location": "Austria",
+   "url": "https://jobicy.com/jobs/164773-event-coordinator-graz",
+   "source": "Jobicy",
+   "posted": "2026-11-29T05:54:48+00:00"
+  },
+  {
+   "title": "Event Coordinator - Frankfurt",
+   "company": "Fever",
+   "location": "Germany",
+   "url": "https://jobicy.com/jobs/164766-event-coordinator-frankfurt",
+   "source": "Jobicy",
+   "posted": "2026-11-29T05:54:10+00:00"
+  },
+  {
+   "title": "Event Coordinator - Braunschweig",
+   "company": "Fever",
+   "location": "Germany",
+   "url": "https://jobicy.com/jobs/164759-event-coordinator-braunschweig",
+   "source": "Jobicy",
+   "posted": "2026-11-29T05:53:39+00:00"
+  },
   {
    "title": "Stage - Assistant(e) Studio et Collection PAP (H/F)",
    "company": "Sezane 3",
@@ -52,14 +132,6 @@
    "posted": "2026-11-28T03:25:38+00:00"
   },
   {
-   "title": "Founding UI/UX Artist, Unannounced Game",
-   "company": "Supercell",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-117449",
-   "source": "Arbeitnow",
-   "posted": "2026-11-27T21:40:13+00:00"
-  },
-  {
    "title": "AppSec Engineer",
    "company": "Fever",
    "location": "Spain",
@@ -68,28 +140,12 @@
    "posted": "2026-11-27T09:32:24+00:00"
   },
   {
-   "title": "3D Game Artist - Core - Puzzle Unit",
-   "company": "Voodoo",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/3d-game-artist-core-puzzle-unit-paris-212488",
-   "source": "Arbeitnow",
-   "posted": "2026-11-27T00:40:13+00:00"
-  },
-  {
    "title": "Brazilian Subject Matter Expert in Fandoms (Music, Pop, Disney & Political Memes)",
    "company": "Welo Global",
    "location": "Brazil",
    "url": "https://jobicy.com/jobs/164467-brazilian-subject-matter-expert-in-fandoms-music-pop-disney-political-memes",
    "source": "Jobicy",
    "posted": "2026-11-26T20:44:32+00:00"
-  },
-  {
-   "title": "3D Concept & Visualization Artist (m/f/d) (Freelance / Working Student)",
-   "company": "Dufour Aerospace",
-   "location": "Dübendorf",
-   "url": "https://www.arbeitnow.ch/jobs/companies/dufour-aerospace/3d-concept-visualization-artist-freelance-working-student-dubendorf-492490",
-   "source": "Arbeitnow",
-   "posted": "2026-11-26T16:01:03+00:00"
   },
   {
    "title": "Personal Assistant",
@@ -180,22 +236,6 @@
    "posted": "2026-11-25T13:20:12+00:00"
   },
   {
-   "title": "Senior Character Artist - Freelance Talent Pool (2027 Opportunities)",
-   "company": "Keywords Intl1",
-   "location": "Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/keywords-intl1/remote-senior-character-artist-freelance-talent-pool-2027-opportunities-netherlands-104704",
-   "source": "Arbeitnow",
-   "posted": "2026-11-25T13:20:12+00:00"
-  },
-  {
-   "title": "Senior 3D Environment Artist - Freelance Talent Pool (2027 Opportunities)",
-   "company": "Keywords Intl1",
-   "location": "Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/keywords-intl1/remote-senior-3d-environment-artist-freelance-talent-pool-2027-opportunities-netherlands-205374",
-   "source": "Arbeitnow",
-   "posted": "2026-11-25T13:20:12+00:00"
-  },
-  {
    "title": "Counsel, Commercial & Product",
    "company": "SeatGeek",
    "location": "USA",
@@ -228,14 +268,6 @@
    "posted": "2026-11-24T14:43:55+00:00"
   },
   {
-   "title": "Generative Motion Artist",
-   "company": "Moon Active",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/164045-generative-motion-artist",
-   "source": "Jobicy",
-   "posted": "2026-11-24T09:29:04+00:00"
-  },
-  {
    "title": "International Audio/Video Remote Hakha Chin Interpreter",
    "company": "Language Services Associates",
    "location": "Anywhere",
@@ -252,52 +284,12 @@
    "posted": "2026-11-24T04:25:32+00:00"
   },
   {
-   "title": "International Audio/Video Remote Karen and Thai Interpreter",
-   "company": "Language Services Associates",
-   "location": "Anywhere",
-   "url": "https://jobicy.com/jobs/153919-international-audio-video-remote-karen-and-thai-interpreter",
-   "source": "Jobicy",
-   "posted": "2026-11-24T04:25:11+00:00"
-  },
-  {
    "title": "Senior Data Analyst",
    "company": "Ruby Labs",
    "location": "Europe",
    "url": "https://jobicy.com/jobs/143979-senior-data-analyst-4",
    "source": "Jobicy",
    "posted": "2026-11-23T03:25:09+00:00"
-  },
-  {
-   "title": "Tech Lead",
-   "company": "Fever",
-   "location": "Brazil",
-   "url": "https://jobicy.com/jobs/163838-tech-lead-3",
-   "source": "Jobicy",
-   "posted": "2026-11-22T11:53:24+00:00"
-  },
-  {
-   "title": "Customer Service Agent: Spanish (12:00 - 21:00)",
-   "company": "Fever",
-   "location": "Brazil",
-   "url": "https://jobicy.com/jobs/163835-customer-service-agent-spanish-1200-2100",
-   "source": "Jobicy",
-   "posted": "2026-11-22T11:53:09+00:00"
-  },
-  {
-   "title": "Customer Service Agent: Korean (morning shift)",
-   "company": "Fever",
-   "location": "Brazil",
-   "url": "https://jobicy.com/jobs/163829-customer-service-agent-korean-morning-shift",
-   "source": "Jobicy",
-   "posted": "2026-11-22T11:52:44+00:00"
-  },
-  {
-   "title": "General Manager, Communication, Media, Entertainment and Technology",
-   "company": "Toptal",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/163812-general-manager-communication-media-entertainment-and-technology",
-   "source": "Jobicy",
-   "posted": "2026-11-22T05:56:42+00:00"
   }
  ]
 }
