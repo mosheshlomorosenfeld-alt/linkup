@@ -1,31 +1,127 @@
 {
- "updated": "2026-12-01T00:08:16+00:00",
+ "updated": "2026-12-02T09:05:42+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 8,
-  "jobicy": 32,
-  "himalayas": 2,
+  "arbeitnow": 4,
+  "jobicy": 40,
+  "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
   {
-   "title": "Audio Engineer - Fully Remote | Upto $39/hr",
-   "company": "Mercor",
-   "location": "Malaysia",
-   "url": "https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-upto-39-hr-5907254254?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-30T20:44:25+00:00"
+   "title": "Senior Software Engineer",
+   "company": "Spotify",
+   "location": "Canada",
+   "url": "https://jobicy.com/jobs/158394-senior-software-engineer-19",
+   "source": "Jobicy",
+   "posted": "2026-12-02T03:26:07+00:00"
   },
   {
-   "title": "AI Sound Engineering Specialist",
-   "company": "Rise Data Labs",
-   "location": "Remote",
-   "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-sound-engineering-specialist?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-30T20:43:44+00:00"
+   "title": "Impact Producer",
+   "company": "Elevenlabs",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/158360-impact-producer",
+   "source": "Jobicy",
+   "posted": "2026-12-02T03:26:06+00:00"
+  },
+  {
+   "title": "Senior Machine Learning Engineer, Personalization",
+   "company": "Spotify",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/158389-senior-machine-learning-engineer-personalization",
+   "source": "Jobicy",
+   "posted": "2026-12-02T03:25:45+00:00"
+  },
+  {
+   "title": "Mobile Growth Manager",
+   "company": "Ruby Labs",
+   "location": "Europe",
+   "url": "https://jobicy.com/jobs/158316-mobile-growth-manager",
+   "source": "Jobicy",
+   "posted": "2026-12-02T03:15:58+00:00"
+  },
+  {
+   "title": "Senior Account Executive - Federal (Intelligence Community Focus)",
+   "company": "Mattermost",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/154266-senior-account-executive-federal-intelligence-community-focus",
+   "source": "Jobicy",
+   "posted": "2026-12-02T03:10:29+00:00"
+  },
+  {
+   "title": "Senior Environment Concept Artist -6 Month Freelance/FTC, Lively",
+   "company": "Keywords Intl1",
+   "location": "France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/keywords-intl1/remote-senior-environment-concept-artist-6-month-freelance-ftc-lively-france-451332",
+   "source": "Arbeitnow",
+   "posted": "2026-12-02T02:20:18+00:00"
+  },
+  {
+   "title": "Lead Vehicle Artist",
+   "company": "Stellarentertainment",
+   "location": "Guildford, UK",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/stellarentertainment/lead-vehicle-artist-guildford-492715",
+   "source": "Arbeitnow",
+   "posted": "2026-12-01T15:40:19+00:00"
+  },
+  {
+   "title": "Lead UI Artist",
+   "company": "Stellarentertainment",
+   "location": "Guildford, UK",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/stellarentertainment/lead-ui-artist-guildford-434349",
+   "source": "Arbeitnow",
+   "posted": "2026-12-01T15:40:19+00:00"
+  },
+  {
+   "title": "Embedded Softwareentwickler Audio / VoIP (m/w/x)",
+   "company": "K-tronik GmbH",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/embedded-softwareentwickler-audio-voip-berlin-162701",
+   "source": "Arbeitnow",
+   "posted": "2026-12-01T12:30:49+00:00"
+  },
+  {
+   "title": "Customer Support Associate",
+   "company": "Fresh Prints",
+   "location": "Philippines",
+   "url": "https://jobicy.com/jobs/165264-customer-support-associate-2",
+   "source": "Jobicy",
+   "posted": "2026-12-01T10:07:36+00:00"
+  },
+  {
+   "title": "Event Manager - Portland (Maine)",
+   "company": "Fever",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/165257-event-manager-portland-maine",
+   "source": "Jobicy",
+   "posted": "2026-12-01T10:03:10+00:00"
+  },
+  {
+   "title": "Event Manager - Manchester (New Hampshire)",
+   "company": "Fever",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/165251-event-manager-manchester-new-hampshire",
+   "source": "Jobicy",
+   "posted": "2026-12-01T10:02:24+00:00"
+  },
+  {
+   "title": "Event Manager - Burlington (Vermont)",
+   "company": "Fever",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/165245-event-manager-burlington-vermont",
+   "source": "Jobicy",
+   "posted": "2026-12-01T10:02:07+00:00"
+  },
+  {
+   "title": "Japanese Multimedia Content Reviewer (Music)",
+   "company": "Welo Global",
+   "location": "Japan, USA",
+   "url": "https://jobicy.com/jobs/165114-japanese-multimedia-content-reviewer-music",
+   "source": "Jobicy",
+   "posted": "2026-12-01T04:35:46+00:00"
   },
   {
    "title": "UI Artist",
@@ -34,30 +130,6 @@
    "url": "https://jobicy.com/jobs/164949-ui-artist-2",
    "source": "Jobicy",
    "posted": "2026-11-30T11:04:47+00:00"
-  },
-  {
-   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-151981",
-   "source": "Arbeitnow",
-   "posted": "2026-11-30T09:30:51+00:00"
-  },
-  {
-   "title": "Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-425095",
-   "source": "Arbeitnow",
-   "posted": "2026-11-30T09:30:51+00:00"
-  },
-  {
-   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-228179",
-   "source": "Arbeitnow",
-   "posted": "2026-11-30T09:30:51+00:00"
   },
   {
    "title": "Event Coordinator - Stuttgart",
@@ -82,14 +154,6 @@
    "url": "https://jobicy.com/jobs/164907-event-coordinator-mannheim",
    "source": "Jobicy",
    "posted": "2026-11-30T04:43:01+00:00"
-  },
-  {
-   "title": "Studio Creative | Styling & Content",
-   "company": "Little Soho",
-   "location": "Diemen",
-   "url": "https://www.arbeitnow.nl/jobs/companies/little-soho/studio-creative-styling-content-diemen-488714",
-   "source": "Arbeitnow",
-   "posted": "2026-11-29T18:30:57+00:00"
   },
   {
    "title": "Senior Producer",
@@ -164,36 +228,12 @@
    "posted": "2026-11-29T05:53:39+00:00"
   },
   {
-   "title": "Stage - Assistant(e) Studio et Collection PAP (H/F)",
-   "company": "Sezane 3",
-   "location": "Paris, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sezane-3/stage-assistante-studio-et-collection-pap-h-f-paris-176347",
-   "source": "Arbeitnow",
-   "posted": "2026-11-28T17:20:08+00:00"
-  },
-  {
-   "title": "Senior/Staff AI Research Engineer",
-   "company": "Hume AI",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/164707-senior-staff-ai-research-engineer",
-   "source": "Jobicy",
-   "posted": "2026-11-28T15:11:07+00:00"
-  },
-  {
    "title": "Event Coordinator - Berne",
    "company": "Fever",
    "location": "Germany",
    "url": "https://jobicy.com/jobs/164698-event-coordinator-berne",
    "source": "Jobicy",
    "posted": "2026-11-28T14:45:20+00:00"
-  },
-  {
-   "title": "Strategic Project Lead - Speech & Audio AI (London)",
-   "company": "Appen",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/157678-strategic-project-lead-speech-audio-ai-london",
-   "source": "Jobicy",
-   "posted": "2026-11-28T03:55:14+00:00"
   },
   {
    "title": "Full-Stack Engineer (Frontend Leaning) - Studio",
@@ -236,14 +276,6 @@
    "posted": "2026-11-26T15:03:23+00:00"
   },
   {
-   "title": "Forward Deployed Engineer",
-   "company": "Mattermost",
-   "location": "Canada",
-   "url": "https://jobicy.com/jobs/164428-forward-deployed-engineer-16",
-   "source": "Jobicy",
-   "posted": "2026-11-26T14:53:41+00:00"
-  },
-  {
    "title": "Associate Director, Music Policy, Spotify for Artists",
    "company": "Spotify",
    "location": "LATAM, Canada, USA",
@@ -274,38 +306,6 @@
    "url": "https://jobicy.com/jobs/164359-cybersecurity-engineer-2",
    "source": "Jobicy",
    "posted": "2026-11-26T11:47:36+00:00"
-  },
-  {
-   "title": "Counsel, Commercial & Product",
-   "company": "SeatGeek",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/164191-counsel-commercial-product",
-   "source": "Jobicy",
-   "posted": "2026-11-24T18:53:28+00:00"
-  },
-  {
-   "title": "Client Success Manager",
-   "company": "SeatGeek",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/164186-client-success-manager-6",
-   "source": "Jobicy",
-   "posted": "2026-11-24T18:53:06+00:00"
-  },
-  {
-   "title": "Strategic Account Manager - UK",
-   "company": "SeatGeek",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/164139-strategic-account-manager-uk",
-   "source": "Jobicy",
-   "posted": "2026-11-24T14:44:04+00:00"
-  },
-  {
-   "title": "Account Manager - UK",
-   "company": "SeatGeek",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/164134-account-manager-uk",
-   "source": "Jobicy",
-   "posted": "2026-11-24T14:43:55+00:00"
   }
  ]
 }
