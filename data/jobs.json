@@ -1,16 +1,80 @@
 {
- "updated": "2026-12-02T09:05:42+00:00",
+ "updated": "2026-12-03T13:32:47+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 4,
-  "jobicy": 40,
+  "arbeitnow": 5,
+  "jobicy": 38,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
+  {
+   "title": "Design Studio Intern",
+   "company": "Vesoma",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/vesoma/design-studio-intern-garching-bei-munchen-167828",
+   "source": "Arbeitnow",
+   "posted": "2026-12-03T09:40:14+00:00"
+  },
+  {
+   "title": "AI Growth Specialist (BDR)",
+   "company": "Descript",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/165569-ai-growth-specialist-bdr",
+   "source": "Jobicy",
+   "posted": "2026-12-03T07:37:18+00:00"
+  },
+  {
+   "title": "Events Design Producer - London (Contract)",
+   "company": "Greenlight Workforce Solutions",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/greenlight-workforce-solutions/events-design-producer-london-contract-191115",
+   "source": "Arbeitnow",
+   "posted": "2026-12-03T06:40:11+00:00"
+  },
+  {
+   "title": "Senior Environment Concept Artist -6 Month Freelance/FTC, Lively",
+   "company": "Keywords Intl1",
+   "location": "Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-environment-concept-artist-6-month-freelance-ftc-lively-germany-27086",
+   "source": "Arbeitnow",
+   "posted": "2026-12-03T06:20:17+00:00"
+  },
+  {
+   "title": "Founding UI/UX Artist, Unannounced Game",
+   "company": "Supercell",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-486763",
+   "source": "Arbeitnow",
+   "posted": "2026-12-03T03:43:51+00:00"
+  },
+  {
+   "title": "CoLM 2026 — Intern",
+   "company": "Spotify",
+   "location": "Sweden, UK, USA",
+   "url": "https://jobicy.com/jobs/154386-colm-2026-intern",
+   "source": "Jobicy",
+   "posted": "2026-12-03T03:40:52+00:00"
+  },
+  {
+   "title": "Video Ads Producer",
+   "company": "Alan",
+   "location": "Paris, France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alan/video-ads-producer-paris-france-18743",
+   "source": "Arbeitnow",
+   "posted": "2026-12-02T15:40:14+00:00"
+  },
+  {
+   "title": "Hydrus - Voice Contributor - Dutch (Netherlands)",
+   "company": "Welo Global",
+   "location": "Netherlands",
+   "url": "https://jobicy.com/jobs/165430-hydrus-voice-contributor-dutch-netherlands",
+   "source": "Jobicy",
+   "posted": "2026-12-02T11:37:22+00:00"
+  },
   {
    "title": "Senior Software Engineer",
    "company": "Spotify",
@@ -50,38 +114,6 @@
    "url": "https://jobicy.com/jobs/154266-senior-account-executive-federal-intelligence-community-focus",
    "source": "Jobicy",
    "posted": "2026-12-02T03:10:29+00:00"
-  },
-  {
-   "title": "Senior Environment Concept Artist -6 Month Freelance/FTC, Lively",
-   "company": "Keywords Intl1",
-   "location": "France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/keywords-intl1/remote-senior-environment-concept-artist-6-month-freelance-ftc-lively-france-451332",
-   "source": "Arbeitnow",
-   "posted": "2026-12-02T02:20:18+00:00"
-  },
-  {
-   "title": "Lead Vehicle Artist",
-   "company": "Stellarentertainment",
-   "location": "Guildford, UK",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/stellarentertainment/lead-vehicle-artist-guildford-492715",
-   "source": "Arbeitnow",
-   "posted": "2026-12-01T15:40:19+00:00"
-  },
-  {
-   "title": "Lead UI Artist",
-   "company": "Stellarentertainment",
-   "location": "Guildford, UK",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/stellarentertainment/lead-ui-artist-guildford-434349",
-   "source": "Arbeitnow",
-   "posted": "2026-12-01T15:40:19+00:00"
-  },
-  {
-   "title": "Embedded Softwareentwickler Audio / VoIP (m/w/x)",
-   "company": "K-tronik GmbH",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/embedded-softwareentwickler-audio-voip-berlin-162701",
-   "source": "Arbeitnow",
-   "posted": "2026-12-01T12:30:49+00:00"
   },
   {
    "title": "Customer Support Associate",
@@ -164,22 +196,6 @@
    "posted": "2026-11-29T11:25:07+00:00"
   },
   {
-   "title": "Sterrennacht Catalan - Audio Transcription Generalist",
-   "company": "Welo Global",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/164877-sterrennacht-catalan-audio-transcription-generalist",
-   "source": "Jobicy",
-   "posted": "2026-11-29T10:57:03+00:00"
-  },
-  {
-   "title": "Sterrennacht Catalan - Audio Transcription Adjudicator",
-   "company": "Welo Global",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/164876-sterrennacht-catalan-audio-transcription-adjudicator",
-   "source": "Jobicy",
-   "posted": "2026-11-29T10:57:01+00:00"
-  },
-  {
    "title": "Event Coordinator - Magdeburg",
    "company": "Fever",
    "location": "Germany",
@@ -252,14 +268,6 @@
    "posted": "2026-11-27T09:32:24+00:00"
   },
   {
-   "title": "Brazilian Subject Matter Expert in Fandoms (Music, Pop, Disney & Political Memes)",
-   "company": "Welo Global",
-   "location": "Brazil",
-   "url": "https://jobicy.com/jobs/164467-brazilian-subject-matter-expert-in-fandoms-music-pop-disney-political-memes",
-   "source": "Jobicy",
-   "posted": "2026-11-26T20:44:32+00:00"
-  },
-  {
    "title": "Personal Assistant",
    "company": "Ruby Labs",
    "location": "Europe",
@@ -282,30 +290,6 @@
    "url": "https://jobicy.com/jobs/164419-associate-director-music-policy-spotify-for-artists",
    "source": "Jobicy",
    "posted": "2026-11-26T14:35:12+00:00"
-  },
-  {
-   "title": "Security Engineer",
-   "company": "Fever",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/164365-security-engineer-4",
-   "source": "Jobicy",
-   "posted": "2026-11-26T11:48:03+00:00"
-  },
-  {
-   "title": "GRC Engineer",
-   "company": "Fever",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/164363-grc-engineer",
-   "source": "Jobicy",
-   "posted": "2026-11-26T11:47:42+00:00"
-  },
-  {
-   "title": "Cybersecurity Engineer",
-   "company": "Fever",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/164359-cybersecurity-engineer-2",
-   "source": "Jobicy",
-   "posted": "2026-11-26T11:47:36+00:00"
   }
  ]
 }
