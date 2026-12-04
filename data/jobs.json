@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T13:32:47+00:00",
+ "updated": "2026-12-04T19:44:56+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 5,
-  "jobicy": 38,
+  "arbeitnow": 4,
+  "jobicy": 39,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
@@ -12,12 +12,68 @@
  },
  "jobs": [
   {
-   "title": "Design Studio Intern",
-   "company": "Vesoma",
-   "location": "Munich",
-   "url": "https://www.arbeitnow.com/jobs/companies/vesoma/design-studio-intern-garching-bei-munchen-167828",
+   "title": "Agentic Low-Code Developer (Microsoft Copilot Studio)",
+   "company": "adesso Netherlands",
+   "location": "Utrecht, Utrecht, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/agentic-low-code-developer-microsoft-copilot-studio-utrecht-353941",
    "source": "Arbeitnow",
-   "posted": "2026-12-03T09:40:14+00:00"
+   "posted": "2026-12-04T18:31:35+00:00"
+  },
+  {
+   "title": "Senior Character Concept Artist (6 Months FTC/Freelance) , Lively",
+   "company": "Keywords Intl1",
+   "location": "Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-character-concept-artist-6-months-ftc-freelance-lively-germany-95636",
+   "source": "Arbeitnow",
+   "posted": "2026-12-04T15:20:06+00:00"
+  },
+  {
+   "title": "Strategic Account Executive, Korea — Advertising and Entertainment",
+   "company": "Higgsfield",
+   "location": "South Korea",
+   "url": "https://jobicy.com/jobs/166917-strategic-account-executive-korea-advertising-and-entertainment",
+   "source": "Jobicy",
+   "posted": "2026-12-04T04:36:09+00:00"
+  },
+  {
+   "title": "Data Analytics Engineer",
+   "company": "Ruby Labs",
+   "location": "Europe",
+   "url": "https://jobicy.com/jobs/158715-data-analytics-engineer-3",
+   "source": "Jobicy",
+   "posted": "2026-12-04T03:27:28+00:00"
+  },
+  {
+   "title": "3D Game Environment Artist",
+   "company": "Nex",
+   "location": "Hong Kong",
+   "url": "https://jobicy.com/jobs/166416-3d-game-environment-artist",
+   "source": "Jobicy",
+   "posted": "2026-12-03T13:36:22+00:00"
+  },
+  {
+   "title": "Applied Research Scientist, AI Research",
+   "company": "Descript",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/166319-applied-research-scientist-ai-research",
+   "source": "Jobicy",
+   "posted": "2026-12-03T13:11:04+00:00"
+  },
+  {
+   "title": "Backend Engineer - Data Infrastructure",
+   "company": "Spotify",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/166197-backend-engineer-data-infrastructure",
+   "source": "Jobicy",
+   "posted": "2026-12-03T12:32:59+00:00"
+  },
+  {
+   "title": "Master's Thesis Internship (5 months) Does AI-generated music make us move as much?",
+   "company": "Institut Mines-Télécom",
+   "location": "Alès, Occitanie, France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/masters-thesis-internship-5-months-does-ai-generated-music-make-us-move-as-much-ales-184488",
+   "source": "Arbeitnow",
+   "posted": "2026-12-03T12:31:32+00:00"
   },
   {
    "title": "AI Growth Specialist (BDR)",
@@ -28,44 +84,12 @@
    "posted": "2026-12-03T07:37:18+00:00"
   },
   {
-   "title": "Events Design Producer - London (Contract)",
-   "company": "Greenlight Workforce Solutions",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/greenlight-workforce-solutions/events-design-producer-london-contract-191115",
-   "source": "Arbeitnow",
-   "posted": "2026-12-03T06:40:11+00:00"
-  },
-  {
-   "title": "Senior Environment Concept Artist -6 Month Freelance/FTC, Lively",
-   "company": "Keywords Intl1",
-   "location": "Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-environment-concept-artist-6-month-freelance-ftc-lively-germany-27086",
-   "source": "Arbeitnow",
-   "posted": "2026-12-03T06:20:17+00:00"
-  },
-  {
-   "title": "Founding UI/UX Artist, Unannounced Game",
-   "company": "Supercell",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-486763",
-   "source": "Arbeitnow",
-   "posted": "2026-12-03T03:43:51+00:00"
-  },
-  {
    "title": "CoLM 2026 — Intern",
    "company": "Spotify",
    "location": "Sweden, UK, USA",
    "url": "https://jobicy.com/jobs/154386-colm-2026-intern",
    "source": "Jobicy",
    "posted": "2026-12-03T03:40:52+00:00"
-  },
-  {
-   "title": "Video Ads Producer",
-   "company": "Alan",
-   "location": "Paris, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/alan/video-ads-producer-paris-france-18743",
-   "source": "Arbeitnow",
-   "posted": "2026-12-02T15:40:14+00:00"
   },
   {
    "title": "Hydrus - Voice Contributor - Dutch (Netherlands)",
@@ -106,14 +130,6 @@
    "url": "https://jobicy.com/jobs/158316-mobile-growth-manager",
    "source": "Jobicy",
    "posted": "2026-12-02T03:15:58+00:00"
-  },
-  {
-   "title": "Senior Account Executive - Federal (Intelligence Community Focus)",
-   "company": "Mattermost",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/154266-senior-account-executive-federal-intelligence-community-focus",
-   "source": "Jobicy",
-   "posted": "2026-12-02T03:10:29+00:00"
   },
   {
    "title": "Customer Support Associate",
@@ -258,38 +274,6 @@
    "url": "https://jobicy.com/jobs/157529-full-stack-engineer-frontend-leaning-studio",
    "source": "Jobicy",
    "posted": "2026-11-28T03:25:38+00:00"
-  },
-  {
-   "title": "AppSec Engineer",
-   "company": "Fever",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/164496-appsec-engineer-2",
-   "source": "Jobicy",
-   "posted": "2026-11-27T09:32:24+00:00"
-  },
-  {
-   "title": "Personal Assistant",
-   "company": "Ruby Labs",
-   "location": "Europe",
-   "url": "https://jobicy.com/jobs/164447-personal-assistant",
-   "source": "Jobicy",
-   "posted": "2026-11-26T15:03:32+00:00"
-  },
-  {
-   "title": "Non-Executive Director (Cyprus)",
-   "company": "Ruby Labs",
-   "location": "Cyprus",
-   "url": "https://jobicy.com/jobs/164442-non-executive-director-cyprus",
-   "source": "Jobicy",
-   "posted": "2026-11-26T15:03:23+00:00"
-  },
-  {
-   "title": "Associate Director, Music Policy, Spotify for Artists",
-   "company": "Spotify",
-   "location": "LATAM, Canada, USA",
-   "url": "https://jobicy.com/jobs/164419-associate-director-music-policy-spotify-for-artists",
-   "source": "Jobicy",
-   "posted": "2026-11-26T14:35:12+00:00"
   }
  ]
 }
