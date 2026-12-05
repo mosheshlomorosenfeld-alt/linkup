@@ -1,16 +1,40 @@
 {
- "updated": "2026-12-04T19:44:56+00:00",
+ "updated": "2026-12-05T19:20:49+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 4,
-  "jobicy": 39,
+  "arbeitnow": 3,
+  "jobicy": 36,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
+  {
+   "title": "Hydrus - Session Director - Spanish (Argentina) - V2",
+   "company": "Welo Global",
+   "location": "Argentina",
+   "url": "https://jobicy.com/jobs/159004-hydrus-session-director-spanish-argentina-v2",
+   "source": "Jobicy",
+   "posted": "2026-12-05T03:09:50+00:00"
+  },
+  {
+   "title": "Hydrus - Session Director - Portuguese (BR) - V2",
+   "company": "Welo Global",
+   "location": "Brazil",
+   "url": "https://jobicy.com/jobs/159000-hydrus-session-director-portuguese-br-v2",
+   "source": "Jobicy",
+   "posted": "2026-12-05T03:09:16+00:00"
+  },
+  {
+   "title": "Audio Recording Project - Cantonese (Hong Kong)",
+   "company": "Welo Global",
+   "location": "Hong Kong",
+   "url": "https://jobicy.com/jobs/158882-audio-recording-project-cantonese-hong-kong",
+   "source": "Jobicy",
+   "posted": "2026-12-05T03:07:20+00:00"
+  },
   {
    "title": "Agentic Low-Code Developer (Microsoft Copilot Studio)",
    "company": "adesso Netherlands",
@@ -68,14 +92,6 @@
    "posted": "2026-12-03T12:32:59+00:00"
   },
   {
-   "title": "Master's Thesis Internship (5 months) Does AI-generated music make us move as much?",
-   "company": "Institut Mines-Télécom",
-   "location": "Alès, Occitanie, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/masters-thesis-internship-5-months-does-ai-generated-music-make-us-move-as-much-ales-184488",
-   "source": "Arbeitnow",
-   "posted": "2026-12-03T12:31:32+00:00"
-  },
-  {
    "title": "AI Growth Specialist (BDR)",
    "company": "Descript",
    "location": "USA",
@@ -92,28 +108,12 @@
    "posted": "2026-12-03T03:40:52+00:00"
   },
   {
-   "title": "Hydrus - Voice Contributor - Dutch (Netherlands)",
-   "company": "Welo Global",
-   "location": "Netherlands",
-   "url": "https://jobicy.com/jobs/165430-hydrus-voice-contributor-dutch-netherlands",
-   "source": "Jobicy",
-   "posted": "2026-12-02T11:37:22+00:00"
-  },
-  {
    "title": "Senior Software Engineer",
    "company": "Spotify",
    "location": "Canada",
    "url": "https://jobicy.com/jobs/158394-senior-software-engineer-19",
    "source": "Jobicy",
    "posted": "2026-12-02T03:26:07+00:00"
-  },
-  {
-   "title": "Impact Producer",
-   "company": "Elevenlabs",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/158360-impact-producer",
-   "source": "Jobicy",
-   "posted": "2026-12-02T03:26:06+00:00"
   },
   {
    "title": "Senior Machine Learning Engineer, Personalization",
@@ -258,22 +258,6 @@
    "url": "https://jobicy.com/jobs/164759-event-coordinator-braunschweig",
    "source": "Jobicy",
    "posted": "2026-11-29T05:53:39+00:00"
-  },
-  {
-   "title": "Event Coordinator - Berne",
-   "company": "Fever",
-   "location": "Germany",
-   "url": "https://jobicy.com/jobs/164698-event-coordinator-berne",
-   "source": "Jobicy",
-   "posted": "2026-11-28T14:45:20+00:00"
-  },
-  {
-   "title": "Full-Stack Engineer (Frontend Leaning) - Studio",
-   "company": "Elevenlabs",
-   "location": "Bulgaria, Poland, UK, USA",
-   "url": "https://jobicy.com/jobs/157529-full-stack-engineer-frontend-leaning-studio",
-   "source": "Jobicy",
-   "posted": "2026-11-28T03:25:38+00:00"
   }
  ]
 }
