@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T19:21:06+00:00",
+ "updated": "2026-12-08T00:34:15+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 4,
-  "jobicy": 47,
+  "arbeitnow": 10,
+  "jobicy": 50,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
@@ -12,20 +12,108 @@
  },
  "jobs": [
   {
-   "title": "Senior Producer - Unannounced Project",
-   "company": "Nmcareers",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nmcareers/senior-producer-unannounced-project-london-201129",
+   "title": "3D Artist (m/w/d)",
+   "company": "Magnolia Home GmbH",
+   "location": "Bremen",
+   "url": "https://www.arbeitnow.com/jobs/companies/magnolia-home-gmbh/3d-artist-bremen-368139",
    "source": "Arbeitnow",
-   "posted": "2026-12-06T12:55:18+00:00"
+   "posted": "2026-12-07T17:00:50+00:00"
   },
   {
-   "title": "Senior Post Producer (m/w/d)",
-   "company": "Wppproduction",
-   "location": "Hamburg",
-   "url": "https://www.arbeitnow.com/jobs/companies/wppproduction/senior-post-producer-hamburg-132208",
+   "title": "ML Research Engineer (Audio)",
+   "company": "ai-coustics",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/ml-research-engineer-audio-berlin-186673",
    "source": "Arbeitnow",
-   "posted": "2026-12-06T12:55:17+00:00"
+   "posted": "2026-12-07T13:00:57+00:00"
+  },
+  {
+   "title": "Senior Producer - Unannounced Project - Natural Motion",
+   "company": "Zyngacareers",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/senior-producer-unannounced-project-natural-motion-london-256565",
+   "source": "Arbeitnow",
+   "posted": "2026-12-07T12:55:16+00:00"
+  },
+  {
+   "title": "Senior Engineering Manager - Agentic Products",
+   "company": "Spotify",
+   "location": "Canada, USA",
+   "url": "https://jobicy.com/jobs/167845-senior-engineering-manager-agentic-products",
+   "source": "Jobicy",
+   "posted": "2026-12-07T10:19:52+00:00"
+  },
+  {
+   "title": "Data Scientist - Music Promotion",
+   "company": "Spotify",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/167841-data-scientist-music-promotion-3",
+   "source": "Jobicy",
+   "posted": "2026-12-07T10:19:28+00:00"
+  },
+  {
+   "title": "Data Scientist - Music Mission",
+   "company": "Spotify",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/167838-data-scientist-music-mission-2",
+   "source": "Jobicy",
+   "posted": "2026-12-07T10:19:22+00:00"
+  },
+  {
+   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-428759",
+   "source": "Arbeitnow",
+   "posted": "2026-12-07T08:01:03+00:00"
+  },
+  {
+   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-196163",
+   "source": "Arbeitnow",
+   "posted": "2026-12-07T08:01:02+00:00"
+  },
+  {
+   "title": "Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-141203",
+   "source": "Arbeitnow",
+   "posted": "2026-12-07T08:01:02+00:00"
+  },
+  {
+   "title": "Growth Associate (Intern)",
+   "company": "Melotech",
+   "location": "Germany, UK, USA",
+   "url": "https://jobicy.com/jobs/167816-growth-associate-intern",
+   "source": "Jobicy",
+   "posted": "2026-12-07T04:44:10+00:00"
+  },
+  {
+   "title": "Organic Growth Lead",
+   "company": "Melotech",
+   "location": "Germany, UK, USA",
+   "url": "https://jobicy.com/jobs/167806-organic-growth-lead",
+   "source": "Jobicy",
+   "posted": "2026-12-07T04:43:21+00:00"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Melotech",
+   "location": "Germany, UK, USA",
+   "url": "https://jobicy.com/jobs/167792-backend-engineer-5",
+   "source": "Jobicy",
+   "posted": "2026-12-07T04:41:52+00:00"
+  },
+  {
+   "title": "Senior Staff Machine Learning Engineer - Content Platform",
+   "company": "Spotify",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/159258-senior-staff-machine-learning-engineer-content-platform",
+   "source": "Jobicy",
+   "posted": "2026-12-07T04:03:06+00:00"
   },
   {
    "title": "Founding Head of Brand",
@@ -172,14 +260,6 @@
    "posted": "2026-12-03T13:36:22+00:00"
   },
   {
-   "title": "Applied Research Scientist, AI Research",
-   "company": "Descript",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/166319-applied-research-scientist-ai-research",
-   "source": "Jobicy",
-   "posted": "2026-12-03T13:11:04+00:00"
-  },
-  {
    "title": "Backend Engineer - Data Infrastructure",
    "company": "Spotify",
    "location": "USA",
@@ -258,38 +338,6 @@
    "url": "https://jobicy.com/jobs/165114-japanese-multimedia-content-reviewer-music",
    "source": "Jobicy",
    "posted": "2026-12-01T04:35:46+00:00"
-  },
-  {
-   "title": "UI Artist",
-   "company": "Moon Active",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/164949-ui-artist-2",
-   "source": "Jobicy",
-   "posted": "2026-11-30T11:04:47+00:00"
-  },
-  {
-   "title": "Event Coordinator - Stuttgart",
-   "company": "Fever",
-   "location": "Germany",
-   "url": "https://jobicy.com/jobs/164915-event-coordinator-stuttgart",
-   "source": "Jobicy",
-   "posted": "2026-11-30T04:43:50+00:00"
-  },
-  {
-   "title": "Event Coordinator - Nuremberg",
-   "company": "Fever",
-   "location": "Germany",
-   "url": "https://jobicy.com/jobs/164912-event-coordinator-nuremberg",
-   "source": "Jobicy",
-   "posted": "2026-11-30T04:43:24+00:00"
-  },
-  {
-   "title": "Event Coordinator - Mannheim",
-   "company": "Fever",
-   "location": "Germany",
-   "url": "https://jobicy.com/jobs/164907-event-coordinator-mannheim",
-   "source": "Jobicy",
-   "posted": "2026-11-30T04:43:01+00:00"
   }
  ]
 }
