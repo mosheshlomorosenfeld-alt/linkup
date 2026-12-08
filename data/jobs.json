@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T00:34:15+00:00",
+ "updated": "2026-12-08T22:27:12+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 10,
-  "jobicy": 50,
+  "arbeitnow": 2,
+  "jobicy": 45,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
@@ -12,28 +12,44 @@
  },
  "jobs": [
   {
-   "title": "3D Artist (m/w/d)",
-   "company": "Magnolia Home GmbH",
-   "location": "Bremen",
-   "url": "https://www.arbeitnow.com/jobs/companies/magnolia-home-gmbh/3d-artist-bremen-368139",
-   "source": "Arbeitnow",
-   "posted": "2026-12-07T17:00:50+00:00"
-  },
-  {
-   "title": "ML Research Engineer (Audio)",
+   "title": "Audio Data Specialist (Recording & Labelling)",
    "company": "ai-coustics",
    "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/ml-research-engineer-audio-berlin-186673",
+   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/audio-data-specialist-recording-labelling-berlin-337880",
    "source": "Arbeitnow",
-   "posted": "2026-12-07T13:00:57+00:00"
+   "posted": "2026-12-08T16:01:12+00:00"
   },
   {
-   "title": "Senior Producer - Unannounced Project - Natural Motion",
-   "company": "Zyngacareers",
+   "title": "Founding UI/UX Artist, Unannounced Game",
+   "company": "Supercell",
    "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/senior-producer-unannounced-project-natural-motion-london-256565",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-340209",
    "source": "Arbeitnow",
-   "posted": "2026-12-07T12:55:16+00:00"
+   "posted": "2026-12-08T09:40:17+00:00"
+  },
+  {
+   "title": "Full Stack Engineer - Music",
+   "company": "Spotify",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/159234-full-stack-engineer-music",
+   "source": "Jobicy",
+   "posted": "2026-12-08T03:08:04+00:00"
+  },
+  {
+   "title": "German Music Localization Specialist",
+   "company": "Welo Global",
+   "location": "Germany, USA",
+   "url": "https://jobicy.com/jobs/159636-german-music-localization-specialist",
+   "source": "Jobicy",
+   "posted": "2026-12-08T03:07:14+00:00"
+  },
+  {
+   "title": "International Audio/Video Remote Korean Interpreter",
+   "company": "Language Services Associates",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/159546-international-audio-video-remote-korean-interpreter-2",
+   "source": "Jobicy",
+   "posted": "2026-12-08T03:05:08+00:00"
   },
   {
    "title": "Senior Engineering Manager - Agentic Products",
@@ -58,30 +74,6 @@
    "url": "https://jobicy.com/jobs/167838-data-scientist-music-mission-2",
    "source": "Jobicy",
    "posted": "2026-12-07T10:19:22+00:00"
-  },
-  {
-   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Mülheim",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-428759",
-   "source": "Arbeitnow",
-   "posted": "2026-12-07T08:01:03+00:00"
-  },
-  {
-   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Mülheim",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-196163",
-   "source": "Arbeitnow",
-   "posted": "2026-12-07T08:01:02+00:00"
-  },
-  {
-   "title": "Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Mülheim",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-141203",
-   "source": "Arbeitnow",
-   "posted": "2026-12-07T08:01:02+00:00"
   },
   {
    "title": "Growth Associate (Intern)",
@@ -228,14 +220,6 @@
    "posted": "2026-12-05T03:07:20+00:00"
   },
   {
-   "title": "Agentic Low-Code Developer (Microsoft Copilot Studio)",
-   "company": "adesso Netherlands",
-   "location": "Utrecht, Utrecht, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/agentic-low-code-developer-microsoft-copilot-studio-utrecht-353941",
-   "source": "Arbeitnow",
-   "posted": "2026-12-04T18:31:35+00:00"
-  },
-  {
    "title": "Strategic Account Executive, Korea — Advertising and Entertainment",
    "company": "Higgsfield",
    "location": "South Korea",
@@ -298,46 +282,6 @@
    "url": "https://jobicy.com/jobs/158316-mobile-growth-manager",
    "source": "Jobicy",
    "posted": "2026-12-02T03:15:58+00:00"
-  },
-  {
-   "title": "Customer Support Associate",
-   "company": "Fresh Prints",
-   "location": "Philippines",
-   "url": "https://jobicy.com/jobs/165264-customer-support-associate-2",
-   "source": "Jobicy",
-   "posted": "2026-12-01T10:07:36+00:00"
-  },
-  {
-   "title": "Event Manager - Portland (Maine)",
-   "company": "Fever",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/165257-event-manager-portland-maine",
-   "source": "Jobicy",
-   "posted": "2026-12-01T10:03:10+00:00"
-  },
-  {
-   "title": "Event Manager - Manchester (New Hampshire)",
-   "company": "Fever",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/165251-event-manager-manchester-new-hampshire",
-   "source": "Jobicy",
-   "posted": "2026-12-01T10:02:24+00:00"
-  },
-  {
-   "title": "Event Manager - Burlington (Vermont)",
-   "company": "Fever",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/165245-event-manager-burlington-vermont",
-   "source": "Jobicy",
-   "posted": "2026-12-01T10:02:07+00:00"
-  },
-  {
-   "title": "Japanese Multimedia Content Reviewer (Music)",
-   "company": "Welo Global",
-   "location": "Japan, USA",
-   "url": "https://jobicy.com/jobs/165114-japanese-multimedia-content-reviewer-music",
-   "source": "Jobicy",
-   "posted": "2026-12-01T04:35:46+00:00"
   }
  ]
 }
