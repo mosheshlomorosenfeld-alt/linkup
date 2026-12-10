@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T22:27:12+00:00",
+ "updated": "2026-12-10T01:33:12+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 2,
-  "jobicy": 45,
+  "arbeitnow": 8,
+  "jobicy": 48,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
@@ -12,20 +12,132 @@
  },
  "jobs": [
   {
-   "title": "Audio Data Specialist (Recording & Labelling)",
-   "company": "ai-coustics",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/audio-data-specialist-recording-labelling-berlin-337880",
+   "title": "Senior VFX Artist",
+   "company": "Keywords Intl1",
+   "location": "Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-vfx-artist-germany-35547",
    "source": "Arbeitnow",
-   "posted": "2026-12-08T16:01:12+00:00"
+   "posted": "2026-12-09T21:20:10+00:00"
   },
   {
-   "title": "Founding UI/UX Artist, Unannounced Game",
-   "company": "Supercell",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-340209",
+   "title": "Engineer, Audio Data & Evaluation",
+   "company": "ai-coustics",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/engineer-audio-data-evaluation-berlin-166720",
    "source": "Arbeitnow",
-   "posted": "2026-12-08T09:40:17+00:00"
+   "posted": "2026-12-09T20:17:32+00:00"
+  },
+  {
+   "title": "Technical Co-Founder / CTO – AI for Healthcare",
+   "company": "Founders Factory",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/founders-factory/technical-co-founder-cto-ai-for-healthcare-berlin-44951",
+   "source": "Arbeitnow",
+   "posted": "2026-12-09T18:40:12+00:00"
+  },
+  {
+   "title": "Ontwikkelmanager HIB Studio (junior, medior, senior)",
+   "company": "Hegeman Bouw & Infra",
+   "location": "Amersfoort, Utrecht, Nederland",
+   "url": "https://www.arbeitnow.nl/jobs/companies/hegeman-bouw-infra/ontwikkelmanager-hib-studio-junior-medior-senior-amersfoort-310860",
+   "source": "Arbeitnow",
+   "posted": "2026-12-09T18:31:27+00:00"
+  },
+  {
+   "title": "Process Engineer HIB Studio (junior, medior, senior)",
+   "company": "Hegeman Bouw & Infra",
+   "location": "Amersfoort, Utrecht, Nederland",
+   "url": "https://www.arbeitnow.nl/jobs/companies/hegeman-bouw-infra/process-engineer-hib-studio-junior-medior-senior-amersfoort-396010",
+   "source": "Arbeitnow",
+   "posted": "2026-12-09T18:31:27+00:00"
+  },
+  {
+   "title": "Senior Engineer, Audio World Simulation",
+   "company": "ai-coustics",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/senior-engineer-audio-world-simulation-berlin-230675",
+   "source": "Arbeitnow",
+   "posted": "2026-12-09T17:30:48+00:00"
+  },
+  {
+   "title": "Influencer Manager (m/w/d) für Reality & Entertainment Talents",
+   "company": "Mediafive GmbH",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/mediafive-gmbh/influencer-manager-fur-reality-entertainment-talents-berlin-209960",
+   "source": "Arbeitnow",
+   "posted": "2026-12-09T15:19:03+00:00"
+  },
+  {
+   "title": "Motion Designer | 3D Artist (m/w/d)",
+   "company": "Light Art Studios GmbH",
+   "location": "Hamburg",
+   "url": "https://www.arbeitnow.com/jobs/companies/light-art-studios-gmbh/motion-designer-3d-artist-hamburg-226521",
+   "source": "Arbeitnow",
+   "posted": "2026-12-09T09:31:07+00:00"
+  },
+  {
+   "title": "Hydrus - Session Director - Spanish (Mexico) - V2",
+   "company": "Welo Global",
+   "location": "Mexico",
+   "url": "https://jobicy.com/jobs/159881-hydrus-session-director-spanish-mexico-v2",
+   "source": "Jobicy",
+   "posted": "2026-12-09T03:27:43+00:00"
+  },
+  {
+   "title": "Hydrus - Session Director - French (France) - V2",
+   "company": "Welo Global",
+   "location": "France",
+   "url": "https://jobicy.com/jobs/159684-hydrus-session-director-french-france-v2",
+   "source": "Jobicy",
+   "posted": "2026-12-09T03:24:48+00:00"
+  },
+  {
+   "title": "Hydrus - Voice Contributor - Swiss German (CH)",
+   "company": "Welo Global",
+   "location": "Switzerland",
+   "url": "https://jobicy.com/jobs/159692-hydrus-voice-contributor-swiss-german-ch",
+   "source": "Jobicy",
+   "posted": "2026-12-09T03:24:33+00:00"
+  },
+  {
+   "title": "Hydrus - Voice Contributor - German (Germany)",
+   "company": "Welo Global",
+   "location": "Germany",
+   "url": "https://jobicy.com/jobs/159691-hydrus-voice-contributor-german-germany",
+   "source": "Jobicy",
+   "posted": "2026-12-09T03:24:31+00:00"
+  },
+  {
+   "title": "Hydrus - Voice Contributor - French (France)",
+   "company": "Welo Global",
+   "location": "France",
+   "url": "https://jobicy.com/jobs/159690-hydrus-voice-contributor-french-france",
+   "source": "Jobicy",
+   "posted": "2026-12-09T03:24:30+00:00"
+  },
+  {
+   "title": "Hydrus - Voice Contributor - English (British)",
+   "company": "Welo Global",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/159689-hydrus-voice-contributor-english-british",
+   "source": "Jobicy",
+   "posted": "2026-12-09T03:24:28+00:00"
+  },
+  {
+   "title": "Hydrus - Session Director - Swiss German (CH) - V2",
+   "company": "Welo Global",
+   "location": "Switzerland",
+   "url": "https://jobicy.com/jobs/159687-hydrus-session-director-swiss-german-ch-v2",
+   "source": "Jobicy",
+   "posted": "2026-12-09T03:24:25+00:00"
+  },
+  {
+   "title": "Hydrus - Session Director - German (Germany) - V2",
+   "company": "Welo Global",
+   "location": "Germany",
+   "url": "https://jobicy.com/jobs/159686-hydrus-session-director-german-germany-v2",
+   "source": "Jobicy",
+   "posted": "2026-12-09T03:24:23+00:00"
   },
   {
    "title": "Full Stack Engineer - Music",
@@ -58,22 +170,6 @@
    "url": "https://jobicy.com/jobs/167845-senior-engineering-manager-agentic-products",
    "source": "Jobicy",
    "posted": "2026-12-07T10:19:52+00:00"
-  },
-  {
-   "title": "Data Scientist - Music Promotion",
-   "company": "Spotify",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/167841-data-scientist-music-promotion-3",
-   "source": "Jobicy",
-   "posted": "2026-12-07T10:19:28+00:00"
-  },
-  {
-   "title": "Data Scientist - Music Mission",
-   "company": "Spotify",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/167838-data-scientist-music-mission-2",
-   "source": "Jobicy",
-   "posted": "2026-12-07T10:19:22+00:00"
   },
   {
    "title": "Growth Associate (Intern)",
@@ -258,30 +354,6 @@
    "url": "https://jobicy.com/jobs/154386-colm-2026-intern",
    "source": "Jobicy",
    "posted": "2026-12-03T03:40:52+00:00"
-  },
-  {
-   "title": "Senior Software Engineer",
-   "company": "Spotify",
-   "location": "Canada",
-   "url": "https://jobicy.com/jobs/158394-senior-software-engineer-19",
-   "source": "Jobicy",
-   "posted": "2026-12-02T03:26:07+00:00"
-  },
-  {
-   "title": "Senior Machine Learning Engineer, Personalization",
-   "company": "Spotify",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/158389-senior-machine-learning-engineer-personalization",
-   "source": "Jobicy",
-   "posted": "2026-12-02T03:25:45+00:00"
-  },
-  {
-   "title": "Mobile Growth Manager",
-   "company": "Ruby Labs",
-   "location": "Europe",
-   "url": "https://jobicy.com/jobs/158316-mobile-growth-manager",
-   "source": "Jobicy",
-   "posted": "2026-12-02T03:15:58+00:00"
   }
  ]
 }
