@@ -1,39 +1,127 @@
 {
- "updated": "2026-12-10T01:33:12+00:00",
+ "updated": "2026-12-11T04:28:15+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 8,
+  "arbeitnow": 7,
   "jobicy": 48,
-  "himalayas": 0,
+  "himalayas": 2,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
   {
-   "title": "Senior VFX Artist",
-   "company": "Keywords Intl1",
-   "location": "Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-vfx-artist-germany-35547",
-   "source": "Arbeitnow",
-   "posted": "2026-12-09T21:20:10+00:00"
+   "title": "Record POV Videos with Your Phone",
+   "company": "Mindrift",
+   "location": "Jamaica",
+   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-3722682433?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-11T02:55:24+00:00"
   },
   {
-   "title": "Engineer, Audio Data & Evaluation",
-   "company": "ai-coustics",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/engineer-audio-data-evaluation-berlin-166720",
-   "source": "Arbeitnow",
-   "posted": "2026-12-09T20:17:32+00:00"
+   "title": "Freelance Transcriptionist - Zaza (Turkey)",
+   "company": "Perle",
+   "location": "Turkey",
+   "url": "https://himalayas.app/companies/perle/jobs/freelance-transcriptionist-zaza-turkey?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-11T02:50:20+00:00"
   },
   {
-   "title": "Technical Co-Founder / CTO – AI for Healthcare",
-   "company": "Founders Factory",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/founders-factory/technical-co-founder-cto-ai-for-healthcare-berlin-44951",
+   "title": "Director Content Operations",
+   "company": "Hasbro",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hasbro/director-content-operations-london-399025",
    "source": "Arbeitnow",
-   "posted": "2026-12-09T18:40:12+00:00"
+   "posted": "2026-12-10T21:55:26+00:00"
+  },
+  {
+   "title": "Senior Post Production Producer",
+   "company": "INDG",
+   "location": "Remote job",
+   "url": "https://www.arbeitnow.nl/jobs/companies/indg/remote-senior-post-production-producer-amsterdam-175384",
+   "source": "Arbeitnow",
+   "posted": "2026-12-10T18:31:25+00:00"
+  },
+  {
+   "title": "Cyber Incident Response Manager",
+   "company": "Fever",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/168395-cyber-incident-response-manager",
+   "source": "Jobicy",
+   "posted": "2026-12-10T16:00:39+00:00"
+  },
+  {
+   "title": "Senior Client Solutions Manager, Sports & Entertainment (US Remote, EST Hours)",
+   "company": "Kyra",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/168340-senior-client-solutions-manager-sports-entertainment-us-remote-est-hours",
+   "source": "Jobicy",
+   "posted": "2026-12-10T12:14:07+00:00"
+  },
+  {
+   "title": "US Tax and Accounting Specialist (CPA / EA), Part-time",
+   "company": "Ruby Labs",
+   "location": "Europe",
+   "url": "https://jobicy.com/jobs/168286-us-tax-and-accounting-specialist-cpa-ea-part-time",
+   "source": "Jobicy",
+   "posted": "2026-12-10T07:50:17+00:00"
+  },
+  {
+   "title": "Audio Data Collection Participant - German language",
+   "company": "Tsmg",
+   "location": "Remote in Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/tsmg/remote-audio-data-collection-participant-german-language-311480",
+   "source": "Arbeitnow",
+   "posted": "2026-12-10T03:26:59+00:00"
+  },
+  {
+   "title": "Audio Data Collection Participant - French language",
+   "company": "Tsmg",
+   "location": "Remote in France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/tsmg/remote-audio-data-collection-participant-french-language-455092",
+   "source": "Arbeitnow",
+   "posted": "2026-12-10T03:26:58+00:00"
+  },
+  {
+   "title": "Hydrus - Session Director - English (British) - V2",
+   "company": "Welo Global",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/159682-hydrus-session-director-english-british-v2",
+   "source": "Jobicy",
+   "posted": "2026-12-10T03:14:12+00:00"
+  },
+  {
+   "title": "Sales Development Representative (EMEA)",
+   "company": "Panopto",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/160690-sales-development-representative-emea-2",
+   "source": "Jobicy",
+   "posted": "2026-12-10T03:13:06+00:00"
+  },
+  {
+   "title": "Talent Pool: Romansh Speakers (Switzerland)",
+   "company": "Welo Global",
+   "location": "Switzerland",
+   "url": "https://jobicy.com/jobs/159909-talent-pool-romansh-speakers-switzerland",
+   "source": "Jobicy",
+   "posted": "2026-12-10T03:11:03+00:00"
+  },
+  {
+   "title": "Head of Product Management - Artist Products",
+   "company": "Spotify",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/154914-head-of-product-management-artist-products",
+   "source": "Jobicy",
+   "posted": "2026-12-10T03:10:35+00:00"
+  },
+  {
+   "title": "Accounting Automation Engineer",
+   "company": "Ruby Labs",
+   "location": "Europe",
+   "url": "https://jobicy.com/jobs/154905-accounting-automation-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-10T03:09:47+00:00"
   },
   {
    "title": "Ontwikkelmanager HIB Studio (junior, medior, senior)",
@@ -50,30 +138,6 @@
    "url": "https://www.arbeitnow.nl/jobs/companies/hegeman-bouw-infra/process-engineer-hib-studio-junior-medior-senior-amersfoort-396010",
    "source": "Arbeitnow",
    "posted": "2026-12-09T18:31:27+00:00"
-  },
-  {
-   "title": "Senior Engineer, Audio World Simulation",
-   "company": "ai-coustics",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/senior-engineer-audio-world-simulation-berlin-230675",
-   "source": "Arbeitnow",
-   "posted": "2026-12-09T17:30:48+00:00"
-  },
-  {
-   "title": "Influencer Manager (m/w/d) für Reality & Entertainment Talents",
-   "company": "Mediafive GmbH",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/mediafive-gmbh/influencer-manager-fur-reality-entertainment-talents-berlin-209960",
-   "source": "Arbeitnow",
-   "posted": "2026-12-09T15:19:03+00:00"
-  },
-  {
-   "title": "Motion Designer | 3D Artist (m/w/d)",
-   "company": "Light Art Studios GmbH",
-   "location": "Hamburg",
-   "url": "https://www.arbeitnow.com/jobs/companies/light-art-studios-gmbh/motion-designer-3d-artist-hamburg-226521",
-   "source": "Arbeitnow",
-   "posted": "2026-12-09T09:31:07+00:00"
   },
   {
    "title": "Hydrus - Session Director - Spanish (Mexico) - V2",
@@ -140,14 +204,6 @@
    "posted": "2026-12-09T03:24:23+00:00"
   },
   {
-   "title": "Full Stack Engineer - Music",
-   "company": "Spotify",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/159234-full-stack-engineer-music",
-   "source": "Jobicy",
-   "posted": "2026-12-08T03:08:04+00:00"
-  },
-  {
    "title": "German Music Localization Specialist",
    "company": "Welo Global",
    "location": "Germany, USA",
@@ -194,14 +250,6 @@
    "url": "https://jobicy.com/jobs/167792-backend-engineer-5",
    "source": "Jobicy",
    "posted": "2026-12-07T04:41:52+00:00"
-  },
-  {
-   "title": "Senior Staff Machine Learning Engineer - Content Platform",
-   "company": "Spotify",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/159258-senior-staff-machine-learning-engineer-content-platform",
-   "source": "Jobicy",
-   "posted": "2026-12-07T04:03:06+00:00"
   },
   {
    "title": "Founding Head of Brand",
@@ -308,52 +356,12 @@
    "posted": "2026-12-05T03:09:16+00:00"
   },
   {
-   "title": "Audio Recording Project - Cantonese (Hong Kong)",
-   "company": "Welo Global",
-   "location": "Hong Kong",
-   "url": "https://jobicy.com/jobs/158882-audio-recording-project-cantonese-hong-kong",
-   "source": "Jobicy",
-   "posted": "2026-12-05T03:07:20+00:00"
-  },
-  {
    "title": "Strategic Account Executive, Korea — Advertising and Entertainment",
    "company": "Higgsfield",
    "location": "South Korea",
    "url": "https://jobicy.com/jobs/166917-strategic-account-executive-korea-advertising-and-entertainment",
    "source": "Jobicy",
    "posted": "2026-12-04T04:36:09+00:00"
-  },
-  {
-   "title": "Data Analytics Engineer",
-   "company": "Ruby Labs",
-   "location": "Europe",
-   "url": "https://jobicy.com/jobs/158715-data-analytics-engineer-3",
-   "source": "Jobicy",
-   "posted": "2026-12-04T03:27:28+00:00"
-  },
-  {
-   "title": "3D Game Environment Artist",
-   "company": "Nex",
-   "location": "Hong Kong",
-   "url": "https://jobicy.com/jobs/166416-3d-game-environment-artist",
-   "source": "Jobicy",
-   "posted": "2026-12-03T13:36:22+00:00"
-  },
-  {
-   "title": "Backend Engineer - Data Infrastructure",
-   "company": "Spotify",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/166197-backend-engineer-data-infrastructure",
-   "source": "Jobicy",
-   "posted": "2026-12-03T12:32:59+00:00"
-  },
-  {
-   "title": "CoLM 2026 — Intern",
-   "company": "Spotify",
-   "location": "Sweden, UK, USA",
-   "url": "https://jobicy.com/jobs/154386-colm-2026-intern",
-   "source": "Jobicy",
-   "posted": "2026-12-03T03:40:52+00:00"
   }
  ]
 }
