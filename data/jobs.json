@@ -1,39 +1,103 @@
 {
- "updated": "2026-12-11T04:28:15+00:00",
+ "updated": "2026-12-12T04:17:51+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 7,
-  "jobicy": 48,
-  "himalayas": 2,
+  "arbeitnow": 4,
+  "jobicy": 50,
+  "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
   {
-   "title": "Record POV Videos with Your Phone",
-   "company": "Mindrift",
-   "location": "Jamaica",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-3722682433?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-11T02:55:24+00:00"
-  },
-  {
-   "title": "Freelance Transcriptionist - Zaza (Turkey)",
-   "company": "Perle",
-   "location": "Turkey",
-   "url": "https://himalayas.app/companies/perle/jobs/freelance-transcriptionist-zaza-turkey?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-11T02:50:20+00:00"
-  },
-  {
-   "title": "Director Content Operations",
-   "company": "Hasbro",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hasbro/director-content-operations-london-399025",
+   "title": "Principal Producer (Live Operations & Economy) 6 Month contract, Electric Square",
+   "company": "Keywords Intl1",
+   "location": "France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/keywords-intl1/remote-principal-producer-live-operations-economy-6-month-contract-electric-square-france-8977",
    "source": "Arbeitnow",
-   "posted": "2026-12-10T21:55:26+00:00"
+   "posted": "2026-12-11T23:20:13+00:00"
+  },
+  {
+   "title": "Global Event Producer",
+   "company": "Pmmalliance",
+   "location": "Hybrid",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/pmmalliance/global-event-producer-london-277023",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11T15:40:10+00:00"
+  },
+  {
+   "title": "Customer Success Manager, Elai Contractor (Central/Eastern Europe)",
+   "company": "Panopto",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe",
+   "source": "Jobicy",
+   "posted": "2026-12-11T13:36:24+00:00"
+  },
+  {
+   "title": "Senior Machine Learning Engineer",
+   "company": "Zencastr",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/168426-senior-machine-learning-engineer-5",
+   "source": "Jobicy",
+   "posted": "2026-12-11T08:18:50+00:00"
+  },
+  {
+   "title": "Senior VFX Artist",
+   "company": "Keywords Intl1",
+   "location": "Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/keywords-intl1/remote-senior-vfx-artist-netherlands-172432",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11T07:20:13+00:00"
+  },
+  {
+   "title": "Account Manager, Americas",
+   "company": "Panopto",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/161048-account-manager-americas",
+   "source": "Jobicy",
+   "posted": "2026-12-11T03:23:43+00:00"
+  },
+  {
+   "title": "Director, Industry Practice Lead - Corporate Enterprise",
+   "company": "Panopto",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/161054-director-industry-practice-lead-corporate-enterprise",
+   "source": "Jobicy",
+   "posted": "2026-12-11T03:23:28+00:00"
+  },
+  {
+   "title": "Ad Operations Specialist, Audio",
+   "company": "BetterHelp",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/161037-ad-operations-specialist-audio",
+   "source": "Jobicy",
+   "posted": "2026-12-11T03:23:17+00:00"
+  },
+  {
+   "title": "International Audio/Video Remote Kurdish and Arabic or Persian Interpreter",
+   "company": "Language Services Associates",
+   "location": "Anywhere",
+   "url": "https://jobicy.com/jobs/154979-international-audio-video-remote-kurdish-and-arabic-or-persian-interpreter",
+   "source": "Jobicy",
+   "posted": "2026-12-11T03:22:21+00:00"
+  },
+  {
+   "title": "International Audio/Video Remote Georgian Interpreter",
+   "company": "Language Services Associates",
+   "location": "Anywhere",
+   "url": "https://jobicy.com/jobs/152792-international-audio-video-remote-georgian-interpreter",
+   "source": "Jobicy",
+   "posted": "2026-12-11T03:22:00+00:00"
+  },
+  {
+   "title": "International Audio/Video Remote Burmese and Karen Interpreter",
+   "company": "Language Services Associates",
+   "location": "Anywhere",
+   "url": "https://jobicy.com/jobs/152785-international-audio-video-remote-burmese-and-karen-interpreter",
+   "source": "Jobicy",
+   "posted": "2026-12-11T03:21:57+00:00"
   },
   {
    "title": "Senior Post Production Producer",
@@ -66,22 +130,6 @@
    "url": "https://jobicy.com/jobs/168286-us-tax-and-accounting-specialist-cpa-ea-part-time",
    "source": "Jobicy",
    "posted": "2026-12-10T07:50:17+00:00"
-  },
-  {
-   "title": "Audio Data Collection Participant - German language",
-   "company": "Tsmg",
-   "location": "Remote in Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/tsmg/remote-audio-data-collection-participant-german-language-311480",
-   "source": "Arbeitnow",
-   "posted": "2026-12-10T03:26:59+00:00"
-  },
-  {
-   "title": "Audio Data Collection Participant - French language",
-   "company": "Tsmg",
-   "location": "Remote in France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/tsmg/remote-audio-data-collection-participant-french-language-455092",
-   "source": "Arbeitnow",
-   "posted": "2026-12-10T03:26:58+00:00"
   },
   {
    "title": "Hydrus - Session Director - English (British) - V2",
@@ -122,22 +170,6 @@
    "url": "https://jobicy.com/jobs/154905-accounting-automation-engineer",
    "source": "Jobicy",
    "posted": "2026-12-10T03:09:47+00:00"
-  },
-  {
-   "title": "Ontwikkelmanager HIB Studio (junior, medior, senior)",
-   "company": "Hegeman Bouw & Infra",
-   "location": "Amersfoort, Utrecht, Nederland",
-   "url": "https://www.arbeitnow.nl/jobs/companies/hegeman-bouw-infra/ontwikkelmanager-hib-studio-junior-medior-senior-amersfoort-310860",
-   "source": "Arbeitnow",
-   "posted": "2026-12-09T18:31:27+00:00"
-  },
-  {
-   "title": "Process Engineer HIB Studio (junior, medior, senior)",
-   "company": "Hegeman Bouw & Infra",
-   "location": "Amersfoort, Utrecht, Nederland",
-   "url": "https://www.arbeitnow.nl/jobs/companies/hegeman-bouw-infra/process-engineer-hib-studio-junior-medior-senior-amersfoort-396010",
-   "source": "Arbeitnow",
-   "posted": "2026-12-09T18:31:27+00:00"
   },
   {
    "title": "Hydrus - Session Director - Spanish (Mexico) - V2",
@@ -330,38 +362,6 @@
    "url": "https://jobicy.com/jobs/167690-full-stack-developer-music-audio",
    "source": "Jobicy",
    "posted": "2026-12-06T07:38:54+00:00"
-  },
-  {
-   "title": "Hydrus - Voice Contributor - English (AU)",
-   "company": "Welo Global",
-   "location": "Australia",
-   "url": "https://jobicy.com/jobs/159106-hydrus-voice-contributor-english-au",
-   "source": "Jobicy",
-   "posted": "2026-12-06T03:12:21+00:00"
-  },
-  {
-   "title": "Hydrus - Session Director - Spanish (Argentina) - V2",
-   "company": "Welo Global",
-   "location": "Argentina",
-   "url": "https://jobicy.com/jobs/159004-hydrus-session-director-spanish-argentina-v2",
-   "source": "Jobicy",
-   "posted": "2026-12-05T03:09:50+00:00"
-  },
-  {
-   "title": "Hydrus - Session Director - Portuguese (BR) - V2",
-   "company": "Welo Global",
-   "location": "Brazil",
-   "url": "https://jobicy.com/jobs/159000-hydrus-session-director-portuguese-br-v2",
-   "source": "Jobicy",
-   "posted": "2026-12-05T03:09:16+00:00"
-  },
-  {
-   "title": "Strategic Account Executive, Korea — Advertising and Entertainment",
-   "company": "Higgsfield",
-   "location": "South Korea",
-   "url": "https://jobicy.com/jobs/166917-strategic-account-executive-korea-advertising-and-entertainment",
-   "source": "Jobicy",
-   "posted": "2026-12-04T04:36:09+00:00"
   }
  ]
 }
