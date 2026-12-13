@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T04:17:51+00:00",
+ "updated": "2026-12-13T02:59:09+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 4,
-  "jobicy": 50,
+  "arbeitnow": 8,
+  "jobicy": 45,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
@@ -12,20 +12,60 @@
  },
  "jobs": [
   {
-   "title": "Principal Producer (Live Operations & Economy) 6 Month contract, Electric Square",
-   "company": "Keywords Intl1",
-   "location": "France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/keywords-intl1/remote-principal-producer-live-operations-economy-6-month-contract-electric-square-france-8977",
+   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-263417",
    "source": "Arbeitnow",
-   "posted": "2026-12-11T23:20:13+00:00"
+   "posted": "2026-12-12T12:30:38+00:00"
   },
   {
-   "title": "Global Event Producer",
-   "company": "Pmmalliance",
-   "location": "Hybrid",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/pmmalliance/global-event-producer-london-277023",
+   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-339951",
    "source": "Arbeitnow",
-   "posted": "2026-12-11T15:40:10+00:00"
+   "posted": "2026-12-12T12:30:38+00:00"
+  },
+  {
+   "title": "Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-139285",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12T12:30:38+00:00"
+  },
+  {
+   "title": "Principal Producer (Live Operations & Economy) 6 Month contract, Electric Square",
+   "company": "Keywords Intl1",
+   "location": "Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-principal-producer-live-operations-economy-6-month-contract-electric-square-germany-213529",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12T12:20:07+00:00"
+  },
+  {
+   "title": "Sales Development Representative",
+   "company": "Panopto",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/161286-sales-development-representative-17",
+   "source": "Jobicy",
+   "posted": "2026-12-12T03:47:01+00:00"
+  },
+  {
+   "title": "Manager, Sales Operations",
+   "company": "Panopto",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/161281-manager-sales-operations",
+   "source": "Jobicy",
+   "posted": "2026-12-12T03:46:56+00:00"
+  },
+  {
+   "title": "Senior Mobile Engineer",
+   "company": "Mattermost",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/154994-senior-mobile-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-12T03:45:07+00:00"
   },
   {
    "title": "Customer Success Manager, Elai Contractor (Central/Eastern Europe)",
@@ -42,14 +82,6 @@
    "url": "https://jobicy.com/jobs/168426-senior-machine-learning-engineer-5",
    "source": "Jobicy",
    "posted": "2026-12-11T08:18:50+00:00"
-  },
-  {
-   "title": "Senior VFX Artist",
-   "company": "Keywords Intl1",
-   "location": "Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/keywords-intl1/remote-senior-vfx-artist-netherlands-172432",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11T07:20:13+00:00"
   },
   {
    "title": "Account Manager, Americas",
@@ -98,14 +130,6 @@
    "url": "https://jobicy.com/jobs/152785-international-audio-video-remote-burmese-and-karen-interpreter",
    "source": "Jobicy",
    "posted": "2026-12-11T03:21:57+00:00"
-  },
-  {
-   "title": "Senior Post Production Producer",
-   "company": "INDG",
-   "location": "Remote job",
-   "url": "https://www.arbeitnow.nl/jobs/companies/indg/remote-senior-post-production-producer-amsterdam-175384",
-   "source": "Arbeitnow",
-   "posted": "2026-12-10T18:31:25+00:00"
   },
   {
    "title": "Cyber Incident Response Manager",
@@ -188,68 +212,12 @@
    "posted": "2026-12-09T03:24:48+00:00"
   },
   {
-   "title": "Hydrus - Voice Contributor - Swiss German (CH)",
-   "company": "Welo Global",
-   "location": "Switzerland",
-   "url": "https://jobicy.com/jobs/159692-hydrus-voice-contributor-swiss-german-ch",
-   "source": "Jobicy",
-   "posted": "2026-12-09T03:24:33+00:00"
-  },
-  {
-   "title": "Hydrus - Voice Contributor - German (Germany)",
-   "company": "Welo Global",
-   "location": "Germany",
-   "url": "https://jobicy.com/jobs/159691-hydrus-voice-contributor-german-germany",
-   "source": "Jobicy",
-   "posted": "2026-12-09T03:24:31+00:00"
-  },
-  {
-   "title": "Hydrus - Voice Contributor - French (France)",
-   "company": "Welo Global",
-   "location": "France",
-   "url": "https://jobicy.com/jobs/159690-hydrus-voice-contributor-french-france",
-   "source": "Jobicy",
-   "posted": "2026-12-09T03:24:30+00:00"
-  },
-  {
-   "title": "Hydrus - Voice Contributor - English (British)",
-   "company": "Welo Global",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/159689-hydrus-voice-contributor-english-british",
-   "source": "Jobicy",
-   "posted": "2026-12-09T03:24:28+00:00"
-  },
-  {
-   "title": "Hydrus - Session Director - Swiss German (CH) - V2",
-   "company": "Welo Global",
-   "location": "Switzerland",
-   "url": "https://jobicy.com/jobs/159687-hydrus-session-director-swiss-german-ch-v2",
-   "source": "Jobicy",
-   "posted": "2026-12-09T03:24:25+00:00"
-  },
-  {
-   "title": "Hydrus - Session Director - German (Germany) - V2",
-   "company": "Welo Global",
-   "location": "Germany",
-   "url": "https://jobicy.com/jobs/159686-hydrus-session-director-german-germany-v2",
-   "source": "Jobicy",
-   "posted": "2026-12-09T03:24:23+00:00"
-  },
-  {
    "title": "German Music Localization Specialist",
    "company": "Welo Global",
    "location": "Germany, USA",
    "url": "https://jobicy.com/jobs/159636-german-music-localization-specialist",
    "source": "Jobicy",
    "posted": "2026-12-08T03:07:14+00:00"
-  },
-  {
-   "title": "International Audio/Video Remote Korean Interpreter",
-   "company": "Language Services Associates",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/159546-international-audio-video-remote-korean-interpreter-2",
-   "source": "Jobicy",
-   "posted": "2026-12-08T03:05:08+00:00"
   },
   {
    "title": "Senior Engineering Manager - Agentic Products",
