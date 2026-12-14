@@ -1,16 +1,104 @@
 {
- "updated": "2026-12-13T02:59:09+00:00",
+ "updated": "2026-12-14T02:31:29+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 8,
-  "jobicy": 45,
+  "arbeitnow": 12,
+  "jobicy": 32,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
+  {
+   "title": "Founding UI/UX Artist, Unannounced Game",
+   "company": "Supercell",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-241529",
+   "source": "Arbeitnow",
+   "posted": "2026-12-13T18:40:11+00:00"
+  },
+  {
+   "title": "Principal Cinematic Producer - Production",
+   "company": "Firesprite",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/firesprite/remote-principal-cinematic-producer-production-188218",
+   "source": "Arbeitnow",
+   "posted": "2026-12-13T03:55:21+00:00"
+  },
+  {
+   "title": "Senior Backend Engineer",
+   "company": "Fever",
+   "location": "Europe",
+   "url": "https://jobicy.com/jobs/161588-senior-backend-engineer-15",
+   "source": "Jobicy",
+   "posted": "2026-12-13T03:30:46+00:00"
+  },
+  {
+   "title": "Lead AI Engineer",
+   "company": "Fever",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/161586-lead-ai-engineer-2",
+   "source": "Jobicy",
+   "posted": "2026-12-13T03:30:44+00:00"
+  },
+  {
+   "title": "Client Director, Sponsorship Sales",
+   "company": "Fever",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/161584-client-director-sponsorship-sales",
+   "source": "Jobicy",
+   "posted": "2026-12-13T03:30:42+00:00"
+  },
+  {
+   "title": "Assistant Site Manager - Events (Bristol)",
+   "company": "Fever",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/161582-assistant-site-manager-events-bristol",
+   "source": "Jobicy",
+   "posted": "2026-12-13T03:30:40+00:00"
+  },
+  {
+   "title": "Lead Security Systems Solutions Engineer",
+   "company": "Bogaard Group International",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/161571-lead-security-systems-solutions-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-13T03:30:29+00:00"
+  },
+  {
+   "title": "General Manager, Communication, Media, Entertainment and Technology - US-Based",
+   "company": "Toptal",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/161539-general-manager-communication-media-entertainment-and-technology-us-based",
+   "source": "Jobicy",
+   "posted": "2026-12-13T03:30:15+00:00"
+  },
+  {
+   "title": "Andromeda Delta - Audio Transcription Rater V2 - Spanish (Spain)",
+   "company": "Welo Global",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/161530-andromeda-delta-audio-transcription-rater-v2-spanish-spain",
+   "source": "Jobicy",
+   "posted": "2026-12-13T03:30:08+00:00"
+  },
+  {
+   "title": "Andromeda Delta - Audio Transcription Rater V2 - Portuguese (Brazil)",
+   "company": "Welo Global",
+   "location": "Brazil",
+   "url": "https://jobicy.com/jobs/161528-andromeda-delta-audio-transcription-rater-v2-portuguese-brazil",
+   "source": "Jobicy",
+   "posted": "2026-12-13T03:30:05+00:00"
+  },
+  {
+   "title": "(Senior) Sales Manager (d/f/m) – Live Entertainment",
+   "company": "Vivenu",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/vivenu/remote-senior-sales-manager-live-entertainment-81236",
+   "source": "Arbeitnow",
+   "posted": "2026-12-13T03:07:28+00:00"
+  },
   {
    "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
    "company": "Lionflence",
@@ -196,22 +284,6 @@
    "posted": "2026-12-10T03:09:47+00:00"
   },
   {
-   "title": "Hydrus - Session Director - Spanish (Mexico) - V2",
-   "company": "Welo Global",
-   "location": "Mexico",
-   "url": "https://jobicy.com/jobs/159881-hydrus-session-director-spanish-mexico-v2",
-   "source": "Jobicy",
-   "posted": "2026-12-09T03:27:43+00:00"
-  },
-  {
-   "title": "Hydrus - Session Director - French (France) - V2",
-   "company": "Welo Global",
-   "location": "France",
-   "url": "https://jobicy.com/jobs/159684-hydrus-session-director-french-france-v2",
-   "source": "Jobicy",
-   "posted": "2026-12-09T03:24:48+00:00"
-  },
-  {
    "title": "German Music Localization Specialist",
    "company": "Welo Global",
    "location": "Germany, USA",
@@ -250,86 +322,6 @@
    "url": "https://jobicy.com/jobs/167792-backend-engineer-5",
    "source": "Jobicy",
    "posted": "2026-12-07T04:41:52+00:00"
-  },
-  {
-   "title": "Founding Head of Brand",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167728-founding-head-of-brand",
-   "source": "Jobicy",
-   "posted": "2026-12-06T08:35:04+00:00"
-  },
-  {
-   "title": "Growth Manager",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167724-growth-manager-2",
-   "source": "Jobicy",
-   "posted": "2026-12-06T08:34:40+00:00"
-  },
-  {
-   "title": "Product Engineer",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167721-product-engineer-4",
-   "source": "Jobicy",
-   "posted": "2026-12-06T08:34:34+00:00"
-  },
-  {
-   "title": "AI/ML Engineer",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167718-ai-ml-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-06T08:33:58+00:00"
-  },
-  {
-   "title": "Entrepreneur in Residence (Intern)",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167712-entrepreneur-in-residence-intern",
-   "source": "Jobicy",
-   "posted": "2026-12-06T08:33:18+00:00"
-  },
-  {
-   "title": "Founders Associate Intern | Summer 2027",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167699-founders-associate-intern-summer-2027",
-   "source": "Jobicy",
-   "posted": "2026-12-06T08:32:16+00:00"
-  },
-  {
-   "title": "Founders Associate",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167698-founders-associate",
-   "source": "Jobicy",
-   "posted": "2026-12-06T07:39:43+00:00"
-  },
-  {
-   "title": "Entrepreneur in Residence",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167696-entrepreneur-in-residence",
-   "source": "Jobicy",
-   "posted": "2026-12-06T07:39:24+00:00"
-  },
-  {
-   "title": "Data Scientist",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167693-data-scientist-8",
-   "source": "Jobicy",
-   "posted": "2026-12-06T07:39:00+00:00"
-  },
-  {
-   "title": "Full-Stack Developer, Music & Audio",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167690-full-stack-developer-music-audio",
-   "source": "Jobicy",
-   "posted": "2026-12-06T07:38:54+00:00"
   }
  ]
 }
