@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T02:31:29+00:00",
+ "updated": "2026-12-15T08:43:38+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
   "arbeitnow": 12,
-  "jobicy": 32,
+  "jobicy": 33,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
@@ -12,20 +12,148 @@
  },
  "jobs": [
   {
+   "title": "Senior Data Scientist, Audio",
+   "company": "Deepgram",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/155260-senior-data-scientist-audio",
+   "source": "Jobicy",
+   "posted": "2026-12-15T03:22:56+00:00"
+  },
+  {
+   "title": "Werkstudent*In (M/W/D) Sales Bei Podstars By Omr",
+   "company": "Ramp106 Gmbh",
+   "location": "Hamburg",
+   "url": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/werkstudentin-sales-bei-podstars-by-omr-hamburg-226898",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15T03:12:39+00:00"
+  },
+  {
+   "title": "SENIOR PROJEKT MANAGER*IN (m/w/d) Branded Podcast - Audio & Video",
+   "company": "Ramp106 Gmbh",
+   "location": "Hamburg",
+   "url": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/senior-projekt-managerin-branded-podcast-audio-video-hamburg-377955",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15T03:12:39+00:00"
+  },
+  {
+   "title": "Talent Investor - Venture Studio",
+   "company": "Founders Factory",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/founders-factory/talent-investor-venture-studio-london-92261",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15T00:40:13+00:00"
+  },
+  {
+   "title": "PR & Influencer-Marketing Manager:in (Film / Entertainment)",
+   "company": "PURE ONE",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/pure-one/pr-influencer-marketing-managerin-film-entertainment-berlin-476227",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14T23:30:42+00:00"
+  },
+  {
+   "title": "Solutions Architect (Media, Entertainment and Agencies) x2 New roles",
+   "company": "databricks",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/solutions-architect-media-entertainment-and-agencies-x2-new-roles-london-311981",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14T18:55:26+00:00"
+  },
+  {
+   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-267224",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14T17:00:54+00:00"
+  },
+  {
+   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-42720",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14T17:00:54+00:00"
+  },
+  {
+   "title": "Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-308194",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14T17:00:54+00:00"
+  },
+  {
+   "title": "Andromeda Delta - Audio Transcription Adjudicator V2 - Portuguese (Brazil)",
+   "company": "Welo Global",
+   "location": "Brazil",
+   "url": "https://jobicy.com/jobs/161938-andromeda-delta-audio-transcription-adjudicator-v2-portuguese-brazil",
+   "source": "Jobicy",
+   "posted": "2026-12-14T03:22:33+00:00"
+  },
+  {
+   "title": "Senior Product Engineer",
+   "company": "Fever",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/161764-senior-product-engineer-2",
+   "source": "Jobicy",
+   "posted": "2026-12-14T03:20:57+00:00"
+  },
+  {
+   "title": "Andromeda Delta - Audio Transcription Adjudicator V2 - Spanish (Spain)",
+   "company": "Welo Global",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/161761-andromeda-delta-audio-transcription-adjudicator-v2-spanish-spain",
+   "source": "Jobicy",
+   "posted": "2026-12-14T03:20:52+00:00"
+  },
+  {
+   "title": "Senior PHP/Wordpress Developer",
+   "company": "Fever",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/161754-senior-php-wordpress-developer",
+   "source": "Jobicy",
+   "posted": "2026-12-14T03:20:46+00:00"
+  },
+  {
+   "title": "Senior Analytics Engineer (Data Modeling & BI)",
+   "company": "Fever",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/161738-senior-analytics-engineer-data-modeling-bi",
+   "source": "Jobicy",
+   "posted": "2026-12-14T03:20:38+00:00"
+  },
+  {
+   "title": "Research Scientist - Generative Audio",
+   "company": "Spotify",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/155214-research-scientist-generative-audio",
+   "source": "Jobicy",
+   "posted": "2026-12-14T03:20:15+00:00"
+  },
+  {
+   "title": "Principal Product Manager - Personalization",
+   "company": "Spotify",
+   "location": "Sweden, UK",
+   "url": "https://jobicy.com/jobs/155213-principal-product-manager-personalization",
+   "source": "Jobicy",
+   "posted": "2026-12-14T03:20:14+00:00"
+  },
+  {
+   "title": "Principal Product Manager - Format Foundations",
+   "company": "Spotify",
+   "location": "Sweden, UK",
+   "url": "https://jobicy.com/jobs/155210-principal-product-manager-format-foundations",
+   "source": "Jobicy",
+   "posted": "2026-12-14T03:20:12+00:00"
+  },
+  {
    "title": "Founding UI/UX Artist, Unannounced Game",
    "company": "Supercell",
    "location": "London",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-241529",
    "source": "Arbeitnow",
    "posted": "2026-12-13T18:40:11+00:00"
-  },
-  {
-   "title": "Principal Cinematic Producer - Production",
-   "company": "Firesprite",
-   "location": "Remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/firesprite/remote-principal-cinematic-producer-production-188218",
-   "source": "Arbeitnow",
-   "posted": "2026-12-13T03:55:21+00:00"
   },
   {
    "title": "Senior Backend Engineer",
@@ -90,46 +218,6 @@
    "url": "https://jobicy.com/jobs/161528-andromeda-delta-audio-transcription-rater-v2-portuguese-brazil",
    "source": "Jobicy",
    "posted": "2026-12-13T03:30:05+00:00"
-  },
-  {
-   "title": "(Senior) Sales Manager (d/f/m) – Live Entertainment",
-   "company": "Vivenu",
-   "location": "Remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/vivenu/remote-senior-sales-manager-live-entertainment-81236",
-   "source": "Arbeitnow",
-   "posted": "2026-12-13T03:07:28+00:00"
-  },
-  {
-   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Mülheim",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-263417",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12T12:30:38+00:00"
-  },
-  {
-   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Mülheim",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-339951",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12T12:30:38+00:00"
-  },
-  {
-   "title": "Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Mülheim",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-139285",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12T12:30:38+00:00"
-  },
-  {
-   "title": "Principal Producer (Live Operations & Economy) 6 Month contract, Electric Square",
-   "company": "Keywords Intl1",
-   "location": "Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-principal-producer-live-operations-economy-6-month-contract-electric-square-germany-213529",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12T12:20:07+00:00"
   },
   {
    "title": "Sales Development Representative",
@@ -204,22 +292,6 @@
    "posted": "2026-12-11T03:22:21+00:00"
   },
   {
-   "title": "International Audio/Video Remote Georgian Interpreter",
-   "company": "Language Services Associates",
-   "location": "Anywhere",
-   "url": "https://jobicy.com/jobs/152792-international-audio-video-remote-georgian-interpreter",
-   "source": "Jobicy",
-   "posted": "2026-12-11T03:22:00+00:00"
-  },
-  {
-   "title": "International Audio/Video Remote Burmese and Karen Interpreter",
-   "company": "Language Services Associates",
-   "location": "Anywhere",
-   "url": "https://jobicy.com/jobs/152785-international-audio-video-remote-burmese-and-karen-interpreter",
-   "source": "Jobicy",
-   "posted": "2026-12-11T03:21:57+00:00"
-  },
-  {
    "title": "Cyber Incident Response Manager",
    "company": "Fever",
    "location": "Spain",
@@ -244,30 +316,6 @@
    "posted": "2026-12-10T07:50:17+00:00"
   },
   {
-   "title": "Hydrus - Session Director - English (British) - V2",
-   "company": "Welo Global",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/159682-hydrus-session-director-english-british-v2",
-   "source": "Jobicy",
-   "posted": "2026-12-10T03:14:12+00:00"
-  },
-  {
-   "title": "Sales Development Representative (EMEA)",
-   "company": "Panopto",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/160690-sales-development-representative-emea-2",
-   "source": "Jobicy",
-   "posted": "2026-12-10T03:13:06+00:00"
-  },
-  {
-   "title": "Talent Pool: Romansh Speakers (Switzerland)",
-   "company": "Welo Global",
-   "location": "Switzerland",
-   "url": "https://jobicy.com/jobs/159909-talent-pool-romansh-speakers-switzerland",
-   "source": "Jobicy",
-   "posted": "2026-12-10T03:11:03+00:00"
-  },
-  {
    "title": "Head of Product Management - Artist Products",
    "company": "Spotify",
    "location": "USA",
@@ -282,46 +330,6 @@
    "url": "https://jobicy.com/jobs/154905-accounting-automation-engineer",
    "source": "Jobicy",
    "posted": "2026-12-10T03:09:47+00:00"
-  },
-  {
-   "title": "German Music Localization Specialist",
-   "company": "Welo Global",
-   "location": "Germany, USA",
-   "url": "https://jobicy.com/jobs/159636-german-music-localization-specialist",
-   "source": "Jobicy",
-   "posted": "2026-12-08T03:07:14+00:00"
-  },
-  {
-   "title": "Senior Engineering Manager - Agentic Products",
-   "company": "Spotify",
-   "location": "Canada, USA",
-   "url": "https://jobicy.com/jobs/167845-senior-engineering-manager-agentic-products",
-   "source": "Jobicy",
-   "posted": "2026-12-07T10:19:52+00:00"
-  },
-  {
-   "title": "Growth Associate (Intern)",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167816-growth-associate-intern",
-   "source": "Jobicy",
-   "posted": "2026-12-07T04:44:10+00:00"
-  },
-  {
-   "title": "Organic Growth Lead",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167806-organic-growth-lead",
-   "source": "Jobicy",
-   "posted": "2026-12-07T04:43:21+00:00"
-  },
-  {
-   "title": "Backend Engineer",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167792-backend-engineer-5",
-   "source": "Jobicy",
-   "posted": "2026-12-07T04:41:52+00:00"
   }
  ]
 }
