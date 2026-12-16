@@ -1,16 +1,64 @@
 {
- "updated": "2026-12-15T08:43:38+00:00",
+ "updated": "2026-12-16T05:04:08+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 12,
-  "jobicy": 33,
-  "himalayas": 0,
+  "arbeitnow": 6,
+  "jobicy": 35,
+  "himalayas": 1,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
+  {
+   "title": "Investment Banking Director, Sports, Media & Entertainment",
+   "company": "Williamblair",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/williamblair/investment-banking-director-sports-media-entertainment-london-103080",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16T03:55:21+00:00"
+  },
+  {
+   "title": "Freelance Transcriptionist - Japanese (Japan)",
+   "company": "Perle",
+   "location": "Japan",
+   "url": "https://himalayas.app/companies/perle/jobs/freelance-transcriptionist-japanese-japan?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-16T03:00:07+00:00"
+  },
+  {
+   "title": "Intern - Digital Art Director - Paris",
+   "company": "Artefactjobs",
+   "location": "9th arrondissement of Paris, 75009, Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/artefactjobs/intern-digital-art-director-paris-9th-arrondissement-of-paris-75009-paris-458003",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16T00:55:26+00:00"
+  },
+  {
+   "title": "Graduate Content Producer, Organic Social",
+   "company": "Zoominfo",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zoominfo/graduate-content-producer-organic-social-london-147352",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15T18:55:32+00:00"
+  },
+  {
+   "title": "Social Media & Content Producer (m/w/d)",
+   "company": "talenthafen GmbH",
+   "location": "Hamburg",
+   "url": "https://www.arbeitnow.com/jobs/companies/talenthafen-gmbh/social-media-content-producer-hamburg-56390",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15T16:00:50+00:00"
+  },
+  {
+   "title": "Strategic Account Executive, Singapore — Advertising and Entertainment",
+   "company": "Higgsfield",
+   "location": "Singapore",
+   "url": "https://jobicy.com/jobs/169203-strategic-account-executive-singapore-advertising-and-entertainment",
+   "source": "Jobicy",
+   "posted": "2026-12-15T13:40:08+00:00"
+  },
   {
    "title": "Senior Data Scientist, Audio",
    "company": "Deepgram",
@@ -34,54 +82,6 @@
    "url": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/senior-projekt-managerin-branded-podcast-audio-video-hamburg-377955",
    "source": "Arbeitnow",
    "posted": "2026-12-15T03:12:39+00:00"
-  },
-  {
-   "title": "Talent Investor - Venture Studio",
-   "company": "Founders Factory",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/founders-factory/talent-investor-venture-studio-london-92261",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15T00:40:13+00:00"
-  },
-  {
-   "title": "PR & Influencer-Marketing Manager:in (Film / Entertainment)",
-   "company": "PURE ONE",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/pure-one/pr-influencer-marketing-managerin-film-entertainment-berlin-476227",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14T23:30:42+00:00"
-  },
-  {
-   "title": "Solutions Architect (Media, Entertainment and Agencies) x2 New roles",
-   "company": "databricks",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/solutions-architect-media-entertainment-and-agencies-x2-new-roles-london-311981",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14T18:55:26+00:00"
-  },
-  {
-   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Mülheim",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-267224",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14T17:00:54+00:00"
-  },
-  {
-   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Mülheim",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-42720",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14T17:00:54+00:00"
-  },
-  {
-   "title": "Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Mülheim",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-308194",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14T17:00:54+00:00"
   },
   {
    "title": "Andromeda Delta - Audio Transcription Adjudicator V2 - Portuguese (Brazil)",
@@ -146,14 +146,6 @@
    "url": "https://jobicy.com/jobs/155210-principal-product-manager-format-foundations",
    "source": "Jobicy",
    "posted": "2026-12-14T03:20:12+00:00"
-  },
-  {
-   "title": "Founding UI/UX Artist, Unannounced Game",
-   "company": "Supercell",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-241529",
-   "source": "Arbeitnow",
-   "posted": "2026-12-13T18:40:11+00:00"
   },
   {
    "title": "Senior Backend Engineer",
