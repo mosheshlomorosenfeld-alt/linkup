@@ -1,31 +1,79 @@
 {
- "updated": "2026-12-16T05:04:08+00:00",
+ "updated": "2026-12-16T20:19:21+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 6,
-  "jobicy": 35,
-  "himalayas": 1,
+  "arbeitnow": 9,
+  "jobicy": 31,
+  "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
   {
-   "title": "Investment Banking Director, Sports, Media & Entertainment",
-   "company": "Williamblair",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/williamblair/investment-banking-director-sports-media-entertainment-london-103080",
+   "title": "Intern - Digital Art Director - Paris",
+   "company": "Artefactlinkedin",
+   "location": "9th arrondissement of Paris, 75009, Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/intern-digital-art-director-paris-9th-arrondissement-of-paris-75009-paris-213158",
    "source": "Arbeitnow",
-   "posted": "2026-12-16T03:55:21+00:00"
+   "posted": "2026-12-16T18:55:25+00:00"
   },
   {
-   "title": "Freelance Transcriptionist - Japanese (Japan)",
-   "company": "Perle",
-   "location": "Japan",
-   "url": "https://himalayas.app/companies/perle/jobs/freelance-transcriptionist-japanese-japan?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-16T03:00:07+00:00"
+   "title": "Digital Art Director",
+   "company": "Artefact",
+   "location": "9th arrondissement of Paris, 75009, Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/artefact/digital-art-director-9th-arrondissement-of-paris-75009-paris-126369",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16T18:55:23+00:00"
+  },
+  {
+   "title": "Co-Found with Founders Factory - Technical Co-Founder, Healthcare Studio",
+   "company": "Founders Factory",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/founders-factory/co-found-with-founders-factory-technical-co-founder-healthcare-studio-london-42335",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16T18:40:13+00:00"
+  },
+  {
+   "title": "Founder & CEO (Data Centre Risk Rating)",
+   "company": "Founders Factory",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/founders-factory/founder-ceo-data-centre-risk-rating-london-306355",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16T18:40:13+00:00"
+  },
+  {
+   "title": "Founder & CEO (Robot Risk Rating)",
+   "company": "Founders Factory",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/founders-factory/founder-ceo-robot-risk-rating-london-165322",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16T18:40:13+00:00"
+  },
+  {
+   "title": "Music Community Ambassador | First Chair Programme",
+   "company": "Matchspace (Music) AG",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/matchspace-music-ag/music-community-ambassador-first-chair-programme-london-148523",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16T12:32:05+00:00"
+  },
+  {
+   "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
+   "company": "nowon AG",
+   "location": "Lucerne",
+   "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16T12:32:03+00:00"
+  },
+  {
+   "title": "Senior Integrated Producer",
+   "company": "Jellyfish",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/jellyfish/senior-integrated-producer-london-337230",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16T09:40:12+00:00"
   },
   {
    "title": "Intern - Digital Art Director - Paris",
@@ -34,22 +82,6 @@
    "url": "https://www.arbeitnow.fr/jobs/companies/artefactjobs/intern-digital-art-director-paris-9th-arrondissement-of-paris-75009-paris-458003",
    "source": "Arbeitnow",
    "posted": "2026-12-16T00:55:26+00:00"
-  },
-  {
-   "title": "Graduate Content Producer, Organic Social",
-   "company": "Zoominfo",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/zoominfo/graduate-content-producer-organic-social-london-147352",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15T18:55:32+00:00"
-  },
-  {
-   "title": "Social Media & Content Producer (m/w/d)",
-   "company": "talenthafen GmbH",
-   "location": "Hamburg",
-   "url": "https://www.arbeitnow.com/jobs/companies/talenthafen-gmbh/social-media-content-producer-hamburg-56390",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15T16:00:50+00:00"
   },
   {
    "title": "Strategic Account Executive, Singapore — Advertising and Entertainment",
@@ -66,22 +98,6 @@
    "url": "https://jobicy.com/jobs/155260-senior-data-scientist-audio",
    "source": "Jobicy",
    "posted": "2026-12-15T03:22:56+00:00"
-  },
-  {
-   "title": "Werkstudent*In (M/W/D) Sales Bei Podstars By Omr",
-   "company": "Ramp106 Gmbh",
-   "location": "Hamburg",
-   "url": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/werkstudentin-sales-bei-podstars-by-omr-hamburg-226898",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15T03:12:39+00:00"
-  },
-  {
-   "title": "SENIOR PROJEKT MANAGER*IN (m/w/d) Branded Podcast - Audio & Video",
-   "company": "Ramp106 Gmbh",
-   "location": "Hamburg",
-   "url": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/senior-projekt-managerin-branded-podcast-audio-video-hamburg-377955",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15T03:12:39+00:00"
   },
   {
    "title": "Andromeda Delta - Audio Transcription Adjudicator V2 - Portuguese (Brazil)",
@@ -250,38 +266,6 @@
    "url": "https://jobicy.com/jobs/168426-senior-machine-learning-engineer-5",
    "source": "Jobicy",
    "posted": "2026-12-11T08:18:50+00:00"
-  },
-  {
-   "title": "Account Manager, Americas",
-   "company": "Panopto",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/161048-account-manager-americas",
-   "source": "Jobicy",
-   "posted": "2026-12-11T03:23:43+00:00"
-  },
-  {
-   "title": "Director, Industry Practice Lead - Corporate Enterprise",
-   "company": "Panopto",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/161054-director-industry-practice-lead-corporate-enterprise",
-   "source": "Jobicy",
-   "posted": "2026-12-11T03:23:28+00:00"
-  },
-  {
-   "title": "Ad Operations Specialist, Audio",
-   "company": "BetterHelp",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/161037-ad-operations-specialist-audio",
-   "source": "Jobicy",
-   "posted": "2026-12-11T03:23:17+00:00"
-  },
-  {
-   "title": "International Audio/Video Remote Kurdish and Arabic or Persian Interpreter",
-   "company": "Language Services Associates",
-   "location": "Anywhere",
-   "url": "https://jobicy.com/jobs/154979-international-audio-video-remote-kurdish-and-arabic-or-persian-interpreter",
-   "source": "Jobicy",
-   "posted": "2026-12-11T03:22:21+00:00"
   },
   {
    "title": "Cyber Incident Response Manager",
