@@ -1,16 +1,104 @@
 {
- "updated": "2026-12-17T17:14:25+00:00",
+ "updated": "2026-12-18T16:48:45+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 4,
-  "jobicy": 27,
+  "arbeitnow": 8,
+  "jobicy": 33,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
+  {
+   "title": "Forward Deployed Engineer (Audio & Voice AI)",
+   "company": "ai-coustics",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/forward-deployed-engineer-audio-voice-ai-berlin-499700",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18T14:01:28+00:00"
+  },
+  {
+   "title": "Senior Media Consultant (Mensch) Gaming & Entertainment",
+   "company": "wppmedia",
+   "location": "Frankfurt",
+   "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-media-consultant-mensch-gaming-entertainment-frankfurt-433392",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18T12:55:21+00:00"
+  },
+  {
+   "title": "Associate Director / Team Lead Media Consulting (Mensch) Gaming & Entertainment",
+   "company": "wppmedia",
+   "location": "Frankfurt",
+   "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/associate-director-team-lead-media-consulting-mensch-gaming-entertainment-frankfurt-167046",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18T12:55:20+00:00"
+  },
+  {
+   "title": "Associate Director, Creative Strategy – Sports & Entertainment, UK",
+   "company": "wppmedia",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-director-creative-strategy-sports-entertainment-uk-london-178523",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18T12:55:20+00:00"
+  },
+  {
+   "title": "Video Ads Producer",
+   "company": "Alan",
+   "location": "Paris, France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alan/video-ads-producer-paris-france-431184",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18T12:40:14+00:00"
+  },
+  {
+   "title": "Lead Product Manager, Fan Experience",
+   "company": "SeatGeek",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/169788-lead-product-manager-fan-experience-2",
+   "source": "Jobicy",
+   "posted": "2026-12-18T12:26:56+00:00"
+  },
+  {
+   "title": "Engineering Manager, SupportX",
+   "company": "SeatGeek",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/169781-engineering-manager-supportx-3",
+   "source": "Jobicy",
+   "posted": "2026-12-18T12:25:58+00:00"
+  },
+  {
+   "title": "Engineering Manager, Core Engineering",
+   "company": "SeatGeek",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/169774-engineering-manager-core-engineering-2",
+   "source": "Jobicy",
+   "posted": "2026-12-18T12:25:45+00:00"
+  },
+  {
+   "title": "Counsel, Litigation & Employment",
+   "company": "SeatGeek",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/169760-counsel-litigation-employment",
+   "source": "Jobicy",
+   "posted": "2026-12-18T12:23:05+00:00"
+  },
+  {
+   "title": "Hydrus - Voice Contributor - Spanish (Latin America) - Argentina",
+   "company": "Welo Global",
+   "location": "Argentina",
+   "url": "https://jobicy.com/jobs/163042-hydrus-voice-contributor-spanish-latin-america-argentina",
+   "source": "Jobicy",
+   "posted": "2026-12-18T02:31:21+00:00"
+  },
+  {
+   "title": "Hydrus - Voice Contributor - Spanish (Mexico)",
+   "company": "Welo Global",
+   "location": "Mexico",
+   "url": "https://jobicy.com/jobs/163043-hydrus-voice-contributor-spanish-mexico",
+   "source": "Jobicy",
+   "posted": "2026-12-18T02:31:08+00:00"
+  },
   {
    "title": "Senior UI Artist - 6 Month FTC/Freelance, Electric Square",
    "company": "Keywords Intl1",
@@ -34,22 +122,6 @@
    "url": "https://jobicy.com/jobs/162570-senior-software-engineer-24",
    "source": "Jobicy",
    "posted": "2026-12-17T02:43:03+00:00"
-  },
-  {
-   "title": "Intern - Digital Art Director - Paris",
-   "company": "Artefactlinkedin",
-   "location": "9th arrondissement of Paris, 75009, Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/intern-digital-art-director-paris-9th-arrondissement-of-paris-75009-paris-213158",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16T18:55:25+00:00"
-  },
-  {
-   "title": "Digital Art Director",
-   "company": "Artefact",
-   "location": "9th arrondissement of Paris, 75009, Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/artefact/digital-art-director-9th-arrondissement-of-paris-75009-paris-126369",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16T18:55:23+00:00"
   },
   {
    "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
@@ -226,14 +298,6 @@
    "url": "https://jobicy.com/jobs/154994-senior-mobile-engineer",
    "source": "Jobicy",
    "posted": "2026-12-12T03:45:07+00:00"
-  },
-  {
-   "title": "Customer Success Manager, Elai Contractor (Central/Eastern Europe)",
-   "company": "Panopto",
-   "location": "EMEA",
-   "url": "https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe",
-   "source": "Jobicy",
-   "posted": "2026-12-11T13:36:24+00:00"
   }
  ]
 }
