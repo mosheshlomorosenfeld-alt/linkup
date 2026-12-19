@@ -1,23 +1,95 @@
 {
- "updated": "2026-12-18T16:48:45+00:00",
+ "updated": "2026-12-19T15:56:06+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
   "arbeitnow": 8,
-  "jobicy": 33,
-  "himalayas": 0,
+  "jobicy": 34,
+  "himalayas": 1,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
   {
+   "title": "Teaching Assistant - MAMHM",
+   "company": "Biola University",
+   "location": "United States",
+   "url": "https://himalayas.app/companies/biola-university/jobs/teaching-assistant-mamhm?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-19T14:51:32+00:00"
+  },
+  {
    "title": "Forward Deployed Engineer (Audio & Voice AI)",
    "company": "ai-coustics",
    "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/forward-deployed-engineer-audio-voice-ai-berlin-499700",
+   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/forward-deployed-engineer-audio-voice-ai-berlin-86437",
    "source": "Arbeitnow",
-   "posted": "2026-12-18T14:01:28+00:00"
+   "posted": "2026-12-19T14:00:51+00:00"
+  },
+  {
+   "title": "Freelance podcast & video producer",
+   "company": "Polarsteps",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/polarsteps/freelance-podcast-video-producer-amsterdam-387131",
+   "source": "Arbeitnow",
+   "posted": "2026-12-19T12:40:19+00:00"
+  },
+  {
+   "title": "Studio Director",
+   "company": "Suitsupply",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/studio-director-amsterdam-148758",
+   "source": "Arbeitnow",
+   "posted": "2026-12-19T06:55:19+00:00"
+  },
+  {
+   "title": "AI Researcher",
+   "company": "Hume AI",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/163134-ai-researcher-3",
+   "source": "Jobicy",
+   "posted": "2026-12-19T02:50:01+00:00"
+  },
+  {
+   "title": "International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter",
+   "company": "Language Services Associates",
+   "location": "Anywhere",
+   "url": "https://jobicy.com/jobs/155762-international-audio-video-remote-toisan-and-mandarin-or-cantonese-interpreter",
+   "source": "Jobicy",
+   "posted": "2026-12-19T02:48:23+00:00"
+  },
+  {
+   "title": "GRC Manager",
+   "company": "Mattermost",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/153443-grc-manager",
+   "source": "Jobicy",
+   "posted": "2026-12-19T02:46:38+00:00"
+  },
+  {
+   "title": "Account Manager - Federal",
+   "company": "Mattermost",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/153438-account-manager-federal",
+   "source": "Jobicy",
+   "posted": "2026-12-19T02:46:37+00:00"
+  },
+  {
+   "title": "Founding UI/UX Artist, Unannounced Game",
+   "company": "Supercell",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-332023",
+   "source": "Arbeitnow",
+   "posted": "2026-12-19T00:40:14+00:00"
+  },
+  {
+   "title": "PR Account Executive - Technology",
+   "company": "Bursonglobalcareers",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/bursonglobalcareers/pr-account-executive-technology-london-389328",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18T18:55:42+00:00"
   },
   {
    "title": "Senior Media Consultant (Mensch) Gaming & Entertainment",
@@ -32,14 +104,6 @@
    "company": "wppmedia",
    "location": "Frankfurt",
    "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/associate-director-team-lead-media-consulting-mensch-gaming-entertainment-frankfurt-167046",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18T12:55:20+00:00"
-  },
-  {
-   "title": "Associate Director, Creative Strategy – Sports & Entertainment, UK",
-   "company": "wppmedia",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-director-creative-strategy-sports-entertainment-uk-london-178523",
    "source": "Arbeitnow",
    "posted": "2026-12-18T12:55:20+00:00"
   },
@@ -100,14 +164,6 @@
    "posted": "2026-12-18T02:31:08+00:00"
   },
   {
-   "title": "Senior UI Artist - 6 Month FTC/Freelance, Electric Square",
-   "company": "Keywords Intl1",
-   "location": "Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-ui-artist-6-month-ftc-freelance-electric-square-germany-325939",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17T15:20:19+00:00"
-  },
-  {
    "title": "Staff Product Design Engineer — Data",
    "company": "Fever",
    "location": "Spain",
@@ -122,14 +178,6 @@
    "url": "https://jobicy.com/jobs/162570-senior-software-engineer-24",
    "source": "Jobicy",
    "posted": "2026-12-17T02:43:03+00:00"
-  },
-  {
-   "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
-   "company": "nowon AG",
-   "location": "Lucerne",
-   "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16T12:32:03+00:00"
   },
   {
    "title": "Strategic Account Executive, Singapore — Advertising and Entertainment",
@@ -274,30 +322,6 @@
    "url": "https://jobicy.com/jobs/161528-andromeda-delta-audio-transcription-rater-v2-portuguese-brazil",
    "source": "Jobicy",
    "posted": "2026-12-13T03:30:05+00:00"
-  },
-  {
-   "title": "Sales Development Representative",
-   "company": "Panopto",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/161286-sales-development-representative-17",
-   "source": "Jobicy",
-   "posted": "2026-12-12T03:47:01+00:00"
-  },
-  {
-   "title": "Manager, Sales Operations",
-   "company": "Panopto",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/161281-manager-sales-operations",
-   "source": "Jobicy",
-   "posted": "2026-12-12T03:46:56+00:00"
-  },
-  {
-   "title": "Senior Mobile Engineer",
-   "company": "Mattermost",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/154994-senior-mobile-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-12T03:45:07+00:00"
   }
  ]
 }
