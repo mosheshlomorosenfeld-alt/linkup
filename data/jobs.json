@@ -1,16 +1,56 @@
 {
- "updated": "2026-12-20T16:11:48+00:00",
+ "updated": "2026-12-21T20:17:20+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 4,
-  "jobicy": 27,
+  "arbeitnow": 5,
+  "jobicy": 19,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
+  {
+   "title": "Customer Service Agent: Korean (00:00 am- 8:00am)",
+   "company": "Fever",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/163441-customer-service-agent-korean-0000-am-800am",
+   "source": "Jobicy",
+   "posted": "2026-12-21T01:09:42+00:00"
+  },
+  {
+   "title": "Crux - Video and Audio QA - German (Germany)",
+   "company": "Welo Global",
+   "location": "Germany",
+   "url": "https://jobicy.com/jobs/163459-crux-video-and-audio-qa-german-germany",
+   "source": "Jobicy",
+   "posted": "2026-12-21T01:09:27+00:00"
+  },
+  {
+   "title": "Product Manager - CDI Paris - Theodo Media & Entertainment",
+   "company": "Theodo",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-media-entertainment-243426",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20T21:07:46+00:00"
+  },
+  {
+   "title": "Key Account Manager - Media & Entertainment - CDI Paris - Theodo",
+   "company": "Theodo",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/key-account-manager-media-entertainment-cdi-paris-theodo-299931",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20T21:07:46+00:00"
+  },
+  {
+   "title": "Physical Security Systems Administrator",
+   "company": "Bogaard Group International",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/170188-physical-security-systems-administrator",
+   "source": "Jobicy",
+   "posted": "2026-12-20T14:59:18+00:00"
+  },
   {
    "title": "Co-Founder & CTO | AI & ML Startup",
    "company": "Founders Factory",
@@ -26,14 +66,6 @@
    "url": "https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter",
    "source": "Jobicy",
    "posted": "2026-12-20T02:50:42+00:00"
-  },
-  {
-   "title": "Forward Deployed Engineer (Audio & Voice AI)",
-   "company": "ai-coustics",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/forward-deployed-engineer-audio-voice-ai-berlin-86437",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19T14:00:51+00:00"
   },
   {
    "title": "Freelance podcast & video producer",
@@ -154,78 +186,6 @@
    "url": "https://jobicy.com/jobs/169203-strategic-account-executive-singapore-advertising-and-entertainment",
    "source": "Jobicy",
    "posted": "2026-12-15T13:40:08+00:00"
-  },
-  {
-   "title": "Senior Data Scientist, Audio",
-   "company": "Deepgram",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/155260-senior-data-scientist-audio",
-   "source": "Jobicy",
-   "posted": "2026-12-15T03:22:56+00:00"
-  },
-  {
-   "title": "Andromeda Delta - Audio Transcription Adjudicator V2 - Portuguese (Brazil)",
-   "company": "Welo Global",
-   "location": "Brazil",
-   "url": "https://jobicy.com/jobs/161938-andromeda-delta-audio-transcription-adjudicator-v2-portuguese-brazil",
-   "source": "Jobicy",
-   "posted": "2026-12-14T03:22:33+00:00"
-  },
-  {
-   "title": "Senior Product Engineer",
-   "company": "Fever",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/161764-senior-product-engineer-2",
-   "source": "Jobicy",
-   "posted": "2026-12-14T03:20:57+00:00"
-  },
-  {
-   "title": "Andromeda Delta - Audio Transcription Adjudicator V2 - Spanish (Spain)",
-   "company": "Welo Global",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/161761-andromeda-delta-audio-transcription-adjudicator-v2-spanish-spain",
-   "source": "Jobicy",
-   "posted": "2026-12-14T03:20:52+00:00"
-  },
-  {
-   "title": "Senior PHP/Wordpress Developer",
-   "company": "Fever",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/161754-senior-php-wordpress-developer",
-   "source": "Jobicy",
-   "posted": "2026-12-14T03:20:46+00:00"
-  },
-  {
-   "title": "Senior Analytics Engineer (Data Modeling & BI)",
-   "company": "Fever",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/161738-senior-analytics-engineer-data-modeling-bi",
-   "source": "Jobicy",
-   "posted": "2026-12-14T03:20:38+00:00"
-  },
-  {
-   "title": "Research Scientist - Generative Audio",
-   "company": "Spotify",
-   "location": "EMEA",
-   "url": "https://jobicy.com/jobs/155214-research-scientist-generative-audio",
-   "source": "Jobicy",
-   "posted": "2026-12-14T03:20:15+00:00"
-  },
-  {
-   "title": "Principal Product Manager - Personalization",
-   "company": "Spotify",
-   "location": "Sweden, UK",
-   "url": "https://jobicy.com/jobs/155213-principal-product-manager-personalization",
-   "source": "Jobicy",
-   "posted": "2026-12-14T03:20:14+00:00"
-  },
-  {
-   "title": "Principal Product Manager - Format Foundations",
-   "company": "Spotify",
-   "location": "Sweden, UK",
-   "url": "https://jobicy.com/jobs/155210-principal-product-manager-format-foundations",
-   "source": "Jobicy",
-   "posted": "2026-12-14T03:20:12+00:00"
   }
  ]
 }
