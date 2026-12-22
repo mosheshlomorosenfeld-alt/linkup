@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T20:17:20+00:00",
+ "updated": "2026-12-22T17:59:44+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 5,
+  "arbeitnow": 12,
   "jobicy": 19,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
@@ -12,20 +12,84 @@
  },
  "jobs": [
   {
+   "title": "Stage - Assistant(e) Studio Imprimés & Composants PAP (H/F)",
+   "company": "Sezane 3",
+   "location": "Paris, France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/sezane-3/stage-assistante-studio-imprimes-composants-pap-h-f-paris-469979",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22T17:20:03+00:00"
+  },
+  {
+   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-389572",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22T15:30:48+00:00"
+  },
+  {
+   "title": "Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-40866",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22T15:30:48+00:00"
+  },
+  {
+   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-156777",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22T15:30:48+00:00"
+  },
+  {
+   "title": "Working Student Content & Media Production (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-content-media-production-gilching-342384",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22T10:20:09+00:00"
+  },
+  {
+   "title": "Stage - Assistant.e Styliste H/F",
+   "company": "AMI PARIS",
+   "location": "Paris, Île-de-France, France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-styliste-h-f-paris-50414",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22T03:31:32+00:00"
+  },
+  {
+   "title": "Senior Product Manager - Audiobooks Format Foundations",
+   "company": "Spotify",
+   "location": "Sweden, UK",
+   "url": "https://jobicy.com/jobs/156179-senior-product-manager-audiobooks-format-foundations",
+   "source": "Jobicy",
+   "posted": "2026-12-22T02:37:40+00:00"
+  },
+  {
+   "title": "Senior User Acquisition Manager, Paid Social Ads",
+   "company": "Ruby Labs",
+   "location": "Europe",
+   "url": "https://jobicy.com/jobs/156150-senior-user-acquisition-manager-paid-social-ads",
+   "source": "Jobicy",
+   "posted": "2026-12-22T02:37:06+00:00"
+  },
+  {
+   "title": "User Acquisition Manager (Meta & SnapChat)",
+   "company": "Ruby Labs",
+   "location": "Europe, Türkiye",
+   "url": "https://jobicy.com/jobs/150980-user-acquisition-manager-meta-snapchat",
+   "source": "Jobicy",
+   "posted": "2026-12-22T02:36:20+00:00"
+  },
+  {
    "title": "Customer Service Agent: Korean (00:00 am- 8:00am)",
    "company": "Fever",
    "location": "Spain",
    "url": "https://jobicy.com/jobs/163441-customer-service-agent-korean-0000-am-800am",
    "source": "Jobicy",
    "posted": "2026-12-21T01:09:42+00:00"
-  },
-  {
-   "title": "Crux - Video and Audio QA - German (Germany)",
-   "company": "Welo Global",
-   "location": "Germany",
-   "url": "https://jobicy.com/jobs/163459-crux-video-and-audio-qa-german-germany",
-   "source": "Jobicy",
-   "posted": "2026-12-21T01:09:27+00:00"
   },
   {
    "title": "Product Manager - CDI Paris - Theodo Media & Entertainment",
@@ -36,28 +100,12 @@
    "posted": "2026-12-20T21:07:46+00:00"
   },
   {
-   "title": "Key Account Manager - Media & Entertainment - CDI Paris - Theodo",
-   "company": "Theodo",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/key-account-manager-media-entertainment-cdi-paris-theodo-299931",
-   "source": "Arbeitnow",
-   "posted": "2026-12-20T21:07:46+00:00"
-  },
-  {
    "title": "Physical Security Systems Administrator",
    "company": "Bogaard Group International",
    "location": "USA",
    "url": "https://jobicy.com/jobs/170188-physical-security-systems-administrator",
    "source": "Jobicy",
    "posted": "2026-12-20T14:59:18+00:00"
-  },
-  {
-   "title": "Co-Founder & CTO | AI & ML Startup",
-   "company": "Founders Factory",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/founders-factory/co-founder-cto-ai-ml-startup-berlin-189973",
-   "source": "Arbeitnow",
-   "posted": "2026-12-20T09:40:14+00:00"
   },
   {
    "title": "International Audio/Video Remote Spanish Interpreter",
@@ -178,14 +226,6 @@
    "url": "https://jobicy.com/jobs/162570-senior-software-engineer-24",
    "source": "Jobicy",
    "posted": "2026-12-17T02:43:03+00:00"
-  },
-  {
-   "title": "Strategic Account Executive, Singapore — Advertising and Entertainment",
-   "company": "Higgsfield",
-   "location": "Singapore",
-   "url": "https://jobicy.com/jobs/169203-strategic-account-executive-singapore-advertising-and-entertainment",
-   "source": "Jobicy",
-   "posted": "2026-12-15T13:40:08+00:00"
   }
  ]
 }
