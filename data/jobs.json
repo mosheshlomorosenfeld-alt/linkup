@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T17:59:44+00:00",
+ "updated": "2026-12-23T17:55:26+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 12,
-  "jobicy": 19,
+  "arbeitnow": 3,
+  "jobicy": 27,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
@@ -12,52 +12,92 @@
  },
  "jobs": [
   {
+   "title": "Senior Product Analyst, Digital Measurement",
+   "company": "Rush Street Interactive",
+   "location": "Canada, USA",
+   "url": "https://jobicy.com/jobs/170877-senior-product-analyst-digital-measurement",
+   "source": "Jobicy",
+   "posted": "2026-12-23T13:08:47+00:00"
+  },
+  {
+   "title": "Data Platform Enablement Lead",
+   "company": "Rush Street Interactive",
+   "location": "Canada",
+   "url": "https://jobicy.com/jobs/170867-data-platform-enablement-lead",
+   "source": "Jobicy",
+   "posted": "2026-12-23T13:06:59+00:00"
+  },
+  {
+   "title": "Senior Campaign Manager, Sports & Entertainment (US EST)",
+   "company": "Kyra",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/170851-senior-campaign-manager-sports-entertainment-us-est",
+   "source": "Jobicy",
+   "posted": "2026-12-23T12:07:55+00:00"
+  },
+  {
+   "title": "Senior Strategist (Lifestyle, Sports & Entertainment), US East Coast Based",
+   "company": "Kyra",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/170834-senior-strategist-lifestyle-sports-entertainment-us-east-coast-based",
+   "source": "Jobicy",
+   "posted": "2026-12-23T12:05:51+00:00"
+  },
+  {
+   "title": "AI Marketing Artist - Yuzu",
+   "company": "Voodoo",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/ai-marketing-artist-yuzu-paris-439873",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23T09:40:12+00:00"
+  },
+  {
+   "title": "Senior Sales Operations Analyst",
+   "company": "Panopto",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/170772-senior-sales-operations-analyst-2",
+   "source": "Jobicy",
+   "posted": "2026-12-23T05:50:08+00:00"
+  },
+  {
+   "title": "Event Marketing Manager, Americas",
+   "company": "Panopto",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/170767-event-marketing-manager-americas",
+   "source": "Jobicy",
+   "posted": "2026-12-23T05:50:01+00:00"
+  },
+  {
+   "title": "Working Student Content & Media Production (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-content-media-production-gilching-414936",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23T03:31:49+00:00"
+  },
+  {
+   "title": "Senior Software Engineer, GTM Engineering",
+   "company": "Mattermost",
+   "location": "Canada",
+   "url": "https://jobicy.com/jobs/170556-senior-software-engineer-gtm-engineering",
+   "source": "Jobicy",
+   "posted": "2026-12-23T02:48:35+00:00"
+  },
+  {
+   "title": "Product Marketing Director",
+   "company": "Mattermost",
+   "location": "Canada",
+   "url": "https://jobicy.com/jobs/170541-product-marketing-director-2",
+   "source": "Jobicy",
+   "posted": "2026-12-23T02:46:54+00:00"
+  },
+  {
    "title": "Stage - Assistant(e) Studio Imprimés & Composants PAP (H/F)",
    "company": "Sezane 3",
    "location": "Paris, France",
    "url": "https://www.arbeitnow.fr/jobs/companies/sezane-3/stage-assistante-studio-imprimes-composants-pap-h-f-paris-469979",
    "source": "Arbeitnow",
    "posted": "2026-12-22T17:20:03+00:00"
-  },
-  {
-   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-389572",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22T15:30:48+00:00"
-  },
-  {
-   "title": "Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-40866",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22T15:30:48+00:00"
-  },
-  {
-   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-156777",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22T15:30:48+00:00"
-  },
-  {
-   "title": "Working Student Content & Media Production (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-content-media-production-gilching-342384",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22T10:20:09+00:00"
-  },
-  {
-   "title": "Stage - Assistant.e Styliste H/F",
-   "company": "AMI PARIS",
-   "location": "Paris, Île-de-France, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-styliste-h-f-paris-50414",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22T03:31:32+00:00"
   },
   {
    "title": "Senior Product Manager - Audiobooks Format Foundations",
@@ -92,14 +132,6 @@
    "posted": "2026-12-21T01:09:42+00:00"
   },
   {
-   "title": "Product Manager - CDI Paris - Theodo Media & Entertainment",
-   "company": "Theodo",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-media-entertainment-243426",
-   "source": "Arbeitnow",
-   "posted": "2026-12-20T21:07:46+00:00"
-  },
-  {
    "title": "Physical Security Systems Administrator",
    "company": "Bogaard Group International",
    "location": "USA",
@@ -114,22 +146,6 @@
    "url": "https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter",
    "source": "Jobicy",
    "posted": "2026-12-20T02:50:42+00:00"
-  },
-  {
-   "title": "Freelance podcast & video producer",
-   "company": "Polarsteps",
-   "location": "Amsterdam",
-   "url": "https://www.arbeitnow.nl/jobs/companies/polarsteps/freelance-podcast-video-producer-amsterdam-387131",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19T12:40:19+00:00"
-  },
-  {
-   "title": "Studio Director",
-   "company": "Suitsupply",
-   "location": "Amsterdam",
-   "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/studio-director-amsterdam-148758",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19T06:55:19+00:00"
   },
   {
    "title": "AI Researcher",
