@@ -1,16 +1,72 @@
 {
- "updated": "2026-12-23T17:55:26+00:00",
+ "updated": "2026-12-24T17:47:30+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 3,
-  "jobicy": 27,
+  "arbeitnow": 5,
+  "jobicy": 24,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
+  {
+   "title": "Founding UI/UX Artist, Unannounced Game",
+   "company": "Supercell",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-487756",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24T06:40:16+00:00"
+  },
+  {
+   "title": "Producer",
+   "company": "Scopely",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/170968-producer",
+   "source": "Jobicy",
+   "posted": "2026-12-23T22:47:34+00:00"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Zencastr",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/170967-qa-engineer-8",
+   "source": "Jobicy",
+   "posted": "2026-12-23T22:47:32+00:00"
+  },
+  {
+   "title": "Student AI Developer / Software Developer (studying in NL)",
+   "company": "Bit",
+   "location": "Amsterdam, Noord-Holland, Nederland",
+   "url": "https://www.arbeitnow.nl/jobs/companies/bit/student-ai-developer-software-developer-studying-in-nl-amsterdam-36133",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23T18:31:36+00:00"
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "company": "Bit",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/bit/forward-deployed-engineer-amsterdam-255167",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23T18:31:36+00:00"
+  },
+  {
+   "title": "Legal stage",
+   "company": "Amsterdam Music Harbour",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/amsterdam-music-harbour/legal-stage-amsterdam-152574",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23T18:31:35+00:00"
+  },
+  {
+   "title": "Internship Data Analytics",
+   "company": "Amsterdam Music Harbour",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/amsterdam-music-harbour/internship-data-analytics-amsterdam-331419",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23T18:31:35+00:00"
+  },
   {
    "title": "Senior Product Analyst, Digital Measurement",
    "company": "Rush Street Interactive",
@@ -44,14 +100,6 @@
    "posted": "2026-12-23T12:05:51+00:00"
   },
   {
-   "title": "AI Marketing Artist - Yuzu",
-   "company": "Voodoo",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/ai-marketing-artist-yuzu-paris-439873",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23T09:40:12+00:00"
-  },
-  {
    "title": "Senior Sales Operations Analyst",
    "company": "Panopto",
    "location": "USA",
@@ -68,14 +116,6 @@
    "posted": "2026-12-23T05:50:01+00:00"
   },
   {
-   "title": "Working Student Content & Media Production (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-content-media-production-gilching-414936",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23T03:31:49+00:00"
-  },
-  {
    "title": "Senior Software Engineer, GTM Engineering",
    "company": "Mattermost",
    "location": "Canada",
@@ -90,14 +130,6 @@
    "url": "https://jobicy.com/jobs/170541-product-marketing-director-2",
    "source": "Jobicy",
    "posted": "2026-12-23T02:46:54+00:00"
-  },
-  {
-   "title": "Stage - Assistant(e) Studio Imprimés & Composants PAP (H/F)",
-   "company": "Sezane 3",
-   "location": "Paris, France",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sezane-3/stage-assistante-studio-imprimes-composants-pap-h-f-paris-469979",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22T17:20:03+00:00"
   },
   {
    "title": "Senior Product Manager - Audiobooks Format Foundations",
@@ -172,14 +204,6 @@
    "posted": "2026-12-19T02:46:38+00:00"
   },
   {
-   "title": "Account Manager - Federal",
-   "company": "Mattermost",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/153438-account-manager-federal",
-   "source": "Jobicy",
-   "posted": "2026-12-19T02:46:37+00:00"
-  },
-  {
    "title": "Lead Product Manager, Fan Experience",
    "company": "SeatGeek",
    "location": "USA",
@@ -210,38 +234,6 @@
    "url": "https://jobicy.com/jobs/169760-counsel-litigation-employment",
    "source": "Jobicy",
    "posted": "2026-12-18T12:23:05+00:00"
-  },
-  {
-   "title": "Hydrus - Voice Contributor - Spanish (Latin America) - Argentina",
-   "company": "Welo Global",
-   "location": "Argentina",
-   "url": "https://jobicy.com/jobs/163042-hydrus-voice-contributor-spanish-latin-america-argentina",
-   "source": "Jobicy",
-   "posted": "2026-12-18T02:31:21+00:00"
-  },
-  {
-   "title": "Hydrus - Voice Contributor - Spanish (Mexico)",
-   "company": "Welo Global",
-   "location": "Mexico",
-   "url": "https://jobicy.com/jobs/163043-hydrus-voice-contributor-spanish-mexico",
-   "source": "Jobicy",
-   "posted": "2026-12-18T02:31:08+00:00"
-  },
-  {
-   "title": "Staff Product Design Engineer — Data",
-   "company": "Fever",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/162577-staff-product-design-engineer-data",
-   "source": "Jobicy",
-   "posted": "2026-12-17T02:43:05+00:00"
-  },
-  {
-   "title": "Senior Software Engineer",
-   "company": "Fever",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/162570-senior-software-engineer-24",
-   "source": "Jobicy",
-   "posted": "2026-12-17T02:43:03+00:00"
   }
  ]
 }
