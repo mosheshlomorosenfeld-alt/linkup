@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T17:47:30+00:00",
+ "updated": "2026-12-25T17:49:12+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 5,
-  "jobicy": 24,
+  "arbeitnow": 7,
+  "jobicy": 19,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
@@ -12,12 +12,52 @@
  },
  "jobs": [
   {
-   "title": "Founding UI/UX Artist, Unannounced Game",
-   "company": "Supercell",
+   "title": "Audio Engineering (Freelance)",
+   "company": "Elevenlabs",
+   "location": "Poland, UK, USA",
+   "url": "https://jobicy.com/jobs/171409-audio-engineering-freelance-2",
+   "source": "Jobicy",
+   "posted": "2026-12-25T05:15:38+00:00"
+  },
+  {
+   "title": "Senior Marketer - Music",
+   "company": "Easol",
    "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-487756",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/easol/senior-marketer-music-london-219238",
    "source": "Arbeitnow",
-   "posted": "2026-12-24T06:40:16+00:00"
+   "posted": "2026-12-25T03:07:27+00:00"
+  },
+  {
+   "title": "Director, Music GTM (UK)",
+   "company": "Easol",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/easol/director-music-gtm-uk-london-65748",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25T03:07:27+00:00"
+  },
+  {
+   "title": "Strategic Account Manager - UK",
+   "company": "SeatGeek",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/171341-strategic-account-manager-uk-2",
+   "source": "Jobicy",
+   "posted": "2026-12-25T01:15:12+00:00"
+  },
+  {
+   "title": "Account Manager - UK",
+   "company": "SeatGeek",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/171337-account-manager-uk-2",
+   "source": "Jobicy",
+   "posted": "2026-12-25T01:12:44+00:00"
+  },
+  {
+   "title": "Videographer & Creative Producer",
+   "company": "Lio",
+   "location": "Munich Office",
+   "url": "https://www.arbeitnow.com/jobs/companies/lio/videographer-creative-producer-munich-498356",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25T00:40:15+00:00"
   },
   {
    "title": "Producer",
@@ -178,62 +218,6 @@
    "url": "https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter",
    "source": "Jobicy",
    "posted": "2026-12-20T02:50:42+00:00"
-  },
-  {
-   "title": "AI Researcher",
-   "company": "Hume AI",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/163134-ai-researcher-3",
-   "source": "Jobicy",
-   "posted": "2026-12-19T02:50:01+00:00"
-  },
-  {
-   "title": "International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter",
-   "company": "Language Services Associates",
-   "location": "Anywhere",
-   "url": "https://jobicy.com/jobs/155762-international-audio-video-remote-toisan-and-mandarin-or-cantonese-interpreter",
-   "source": "Jobicy",
-   "posted": "2026-12-19T02:48:23+00:00"
-  },
-  {
-   "title": "GRC Manager",
-   "company": "Mattermost",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/153443-grc-manager",
-   "source": "Jobicy",
-   "posted": "2026-12-19T02:46:38+00:00"
-  },
-  {
-   "title": "Lead Product Manager, Fan Experience",
-   "company": "SeatGeek",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/169788-lead-product-manager-fan-experience-2",
-   "source": "Jobicy",
-   "posted": "2026-12-18T12:26:56+00:00"
-  },
-  {
-   "title": "Engineering Manager, SupportX",
-   "company": "SeatGeek",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/169781-engineering-manager-supportx-3",
-   "source": "Jobicy",
-   "posted": "2026-12-18T12:25:58+00:00"
-  },
-  {
-   "title": "Engineering Manager, Core Engineering",
-   "company": "SeatGeek",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/169774-engineering-manager-core-engineering-2",
-   "source": "Jobicy",
-   "posted": "2026-12-18T12:25:45+00:00"
-  },
-  {
-   "title": "Counsel, Litigation & Employment",
-   "company": "SeatGeek",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/169760-counsel-litigation-employment",
-   "source": "Jobicy",
-   "posted": "2026-12-18T12:23:05+00:00"
   }
  ]
 }
