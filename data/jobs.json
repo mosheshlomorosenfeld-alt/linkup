@@ -1,16 +1,72 @@
 {
- "updated": "2026-12-25T17:49:12+00:00",
+ "updated": "2026-12-26T16:52:37+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 7,
+  "arbeitnow": 11,
   "jobicy": 19,
-  "himalayas": 0,
+  "himalayas": 4,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
+  {
+   "title": "Record First-Person Videos of Everyday Tasks",
+   "company": "Mindrift",
+   "location": "Peru",
+   "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-7102142939?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-26T15:00:41+00:00"
+  },
+  {
+   "title": "Record POV Videos with Your Phone",
+   "company": "Mindrift",
+   "location": "Slovakia",
+   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-5818519392?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-26T14:40:40+00:00"
+  },
+  {
+   "title": "Record POV videos at home, flexible schedule",
+   "company": "Mindrift",
+   "location": "Georgia",
+   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-7002902279?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-26T14:29:06+00:00"
+  },
+  {
+   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-411244",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26T14:00:54+00:00"
+  },
+  {
+   "title": "Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-157597",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26T14:00:54+00:00"
+  },
+  {
+   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-109640",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26T14:00:54+00:00"
+  },
+  {
+   "title": "Lead Data Scientist, Product",
+   "company": "Descript",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/171843-lead-data-scientist-product",
+   "source": "Jobicy",
+   "posted": "2026-12-26T13:30:42+00:00"
+  },
   {
    "title": "Audio Engineering (Freelance)",
    "company": "Elevenlabs",
@@ -18,22 +74,6 @@
    "url": "https://jobicy.com/jobs/171409-audio-engineering-freelance-2",
    "source": "Jobicy",
    "posted": "2026-12-25T05:15:38+00:00"
-  },
-  {
-   "title": "Senior Marketer - Music",
-   "company": "Easol",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/easol/senior-marketer-music-london-219238",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25T03:07:27+00:00"
-  },
-  {
-   "title": "Director, Music GTM (UK)",
-   "company": "Easol",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/easol/director-music-gtm-uk-london-65748",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25T03:07:27+00:00"
   },
   {
    "title": "Strategic Account Manager - UK",
@@ -210,14 +250,6 @@
    "url": "https://jobicy.com/jobs/170188-physical-security-systems-administrator",
    "source": "Jobicy",
    "posted": "2026-12-20T14:59:18+00:00"
-  },
-  {
-   "title": "International Audio/Video Remote Spanish Interpreter",
-   "company": "Language Services Associates",
-   "location": "Anywhere",
-   "url": "https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter",
-   "source": "Jobicy",
-   "posted": "2026-12-20T02:50:42+00:00"
   }
  ]
 }
