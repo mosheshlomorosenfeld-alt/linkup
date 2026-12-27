@@ -1,39 +1,63 @@
 {
- "updated": "2026-12-26T16:52:37+00:00",
+ "updated": "2026-12-27T17:24:54+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 11,
-  "jobicy": 19,
-  "himalayas": 4,
+  "arbeitnow": 9,
+  "jobicy": 21,
+  "himalayas": 2,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
   {
-   "title": "Record First-Person Videos of Everyday Tasks",
-   "company": "Mindrift",
-   "location": "Peru",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-7102142939?utm_source=api",
+   "title": "B2B Meta Ads & Creative Lead",
+   "company": "Scalify",
+   "location": "Moldova, Ukraine",
+   "url": "https://himalayas.app/companies/scalify/jobs/b2b-meta-ads-creative-lead?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-26T15:00:41+00:00"
+   "posted": "2026-12-27T13:34:33+00:00"
   },
   {
-   "title": "Record POV Videos with Your Phone",
-   "company": "Mindrift",
-   "location": "Slovakia",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-5818519392?utm_source=api",
+   "title": "B2B Meta Ads & Creative Specialist",
+   "company": "Scalify",
+   "location": "Philippines",
+   "url": "https://himalayas.app/companies/scalify/jobs/b2b-meta-ads-creative-specialist?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-26T14:40:40+00:00"
+   "posted": "2026-12-27T13:34:10+00:00"
   },
   {
-   "title": "Record POV videos at home, flexible schedule",
-   "company": "Mindrift",
-   "location": "Georgia",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-7002902279?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-26T14:29:06+00:00"
+   "title": "GRC Engineer",
+   "company": "Fever",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/172091-grc-engineer-2",
+   "source": "Jobicy",
+   "posted": "2026-12-27T05:32:17+00:00"
+  },
+  {
+   "title": "Cybersecurity Engineer",
+   "company": "Fever",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/172088-cybersecurity-engineer-4",
+   "source": "Jobicy",
+   "posted": "2026-12-27T05:32:12+00:00"
+  },
+  {
+   "title": "Non-Executive Director (Cyprus)",
+   "company": "Ruby Labs",
+   "location": "Cyprus",
+   "url": "https://jobicy.com/jobs/172056-non-executive-director-cyprus-2",
+   "source": "Jobicy",
+   "posted": "2026-12-27T02:41:23+00:00"
+  },
+  {
+   "title": "Creative Strategist & Producer (m/f/d)",
+   "company": "praxipal",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26T21:40:12+00:00"
   },
   {
    "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
@@ -92,14 +116,6 @@
    "posted": "2026-12-25T01:12:44+00:00"
   },
   {
-   "title": "Videographer & Creative Producer",
-   "company": "Lio",
-   "location": "Munich Office",
-   "url": "https://www.arbeitnow.com/jobs/companies/lio/videographer-creative-producer-munich-498356",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25T00:40:15+00:00"
-  },
-  {
    "title": "Producer",
    "company": "Scopely",
    "location": "USA",
@@ -130,22 +146,6 @@
    "url": "https://www.arbeitnow.nl/jobs/companies/bit/forward-deployed-engineer-amsterdam-255167",
    "source": "Arbeitnow",
    "posted": "2026-12-23T18:31:36+00:00"
-  },
-  {
-   "title": "Legal stage",
-   "company": "Amsterdam Music Harbour",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/amsterdam-music-harbour/legal-stage-amsterdam-152574",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23T18:31:35+00:00"
-  },
-  {
-   "title": "Internship Data Analytics",
-   "company": "Amsterdam Music Harbour",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/amsterdam-music-harbour/internship-data-analytics-amsterdam-331419",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23T18:31:35+00:00"
   },
   {
    "title": "Senior Product Analyst, Digital Measurement",
@@ -242,14 +242,6 @@
    "url": "https://jobicy.com/jobs/163441-customer-service-agent-korean-0000-am-800am",
    "source": "Jobicy",
    "posted": "2026-12-21T01:09:42+00:00"
-  },
-  {
-   "title": "Physical Security Systems Administrator",
-   "company": "Bogaard Group International",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/170188-physical-security-systems-administrator",
-   "source": "Jobicy",
-   "posted": "2026-12-20T14:59:18+00:00"
   }
  ]
 }
