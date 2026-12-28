@@ -1,31 +1,87 @@
 {
- "updated": "2026-12-27T17:24:54+00:00",
+ "updated": "2026-12-28T21:32:48+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
-  "arbeitnow": 9,
-  "jobicy": 21,
-  "himalayas": 2,
+  "arbeitnow": 8,
+  "jobicy": 25,
+  "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
   {
-   "title": "B2B Meta Ads & Creative Lead",
-   "company": "Scalify",
-   "location": "Moldova, Ukraine",
-   "url": "https://himalayas.app/companies/scalify/jobs/b2b-meta-ads-creative-lead?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-27T13:34:33+00:00"
+   "title": "Microsoft Copilot Studio und AI Solutions Consultant (m/w/d)",
+   "company": "Skaylink",
+   "location": "Hamburg",
+   "url": "https://www.arbeitnow.com/jobs/companies/skaylink/microsoft-copilot-studio-und-ai-solutions-consultant-hamburg-154498",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28T18:08:53+00:00"
   },
   {
-   "title": "B2B Meta Ads & Creative Specialist",
-   "company": "Scalify",
-   "location": "Philippines",
-   "url": "https://himalayas.app/companies/scalify/jobs/b2b-meta-ads-creative-specialist?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-27T13:34:10+00:00"
+   "title": "Manager, Identity and Access Management",
+   "company": "Rush Street Interactive",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/172508-manager-identity-and-access-management",
+   "source": "Jobicy",
+   "posted": "2026-12-28T15:32:59+00:00"
+  },
+  {
+   "title": "Digital Media Specialist",
+   "company": "Rush Street Interactive",
+   "location": "Canada, USA",
+   "url": "https://jobicy.com/jobs/172502-digital-media-specialist",
+   "source": "Jobicy",
+   "posted": "2026-12-28T15:32:50+00:00"
+  },
+  {
+   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-230303",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28T09:00:45+00:00"
+  },
+  {
+   "title": "Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-53291",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28T09:00:44+00:00"
+  },
+  {
+   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-167270",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28T09:00:44+00:00"
+  },
+  {
+   "title": "Regional Director, Enterprise Sales",
+   "company": "OpenArt AI",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/172387-regional-director-enterprise-sales",
+   "source": "Jobicy",
+   "posted": "2026-12-28T05:51:35+00:00"
+  },
+  {
+   "title": "AppSec Engineer",
+   "company": "Fever",
+   "location": "Spain",
+   "url": "https://jobicy.com/jobs/172370-appsec-engineer-3",
+   "source": "Jobicy",
+   "posted": "2026-12-28T03:56:05+00:00"
+  },
+  {
+   "title": "General Manager, Communication, Media, Entertainment and Technology",
+   "company": "Toptal",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/172196-general-manager-communication-media-entertainment-and-technology-2",
+   "source": "Jobicy",
+   "posted": "2026-12-27T14:36:23+00:00"
   },
   {
    "title": "GRC Engineer",
@@ -58,30 +114,6 @@
    "url": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364",
    "source": "Arbeitnow",
    "posted": "2026-12-26T21:40:12+00:00"
-  },
-  {
-   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-411244",
-   "source": "Arbeitnow",
-   "posted": "2026-12-26T14:00:54+00:00"
-  },
-  {
-   "title": "Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-157597",
-   "source": "Arbeitnow",
-   "posted": "2026-12-26T14:00:54+00:00"
-  },
-  {
-   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-109640",
-   "source": "Arbeitnow",
-   "posted": "2026-12-26T14:00:54+00:00"
   },
   {
    "title": "Lead Data Scientist, Product",
@@ -130,22 +162,6 @@
    "url": "https://jobicy.com/jobs/170967-qa-engineer-8",
    "source": "Jobicy",
    "posted": "2026-12-23T22:47:32+00:00"
-  },
-  {
-   "title": "Student AI Developer / Software Developer (studying in NL)",
-   "company": "Bit",
-   "location": "Amsterdam, Noord-Holland, Nederland",
-   "url": "https://www.arbeitnow.nl/jobs/companies/bit/student-ai-developer-software-developer-studying-in-nl-amsterdam-36133",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23T18:31:36+00:00"
-  },
-  {
-   "title": "Forward Deployed Engineer",
-   "company": "Bit",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/bit/forward-deployed-engineer-amsterdam-255167",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23T18:31:36+00:00"
   },
   {
    "title": "Senior Product Analyst, Digital Measurement",
@@ -234,14 +250,6 @@
    "url": "https://jobicy.com/jobs/150980-user-acquisition-manager-meta-snapchat",
    "source": "Jobicy",
    "posted": "2026-12-22T02:36:20+00:00"
-  },
-  {
-   "title": "Customer Service Agent: Korean (00:00 am- 8:00am)",
-   "company": "Fever",
-   "location": "Spain",
-   "url": "https://jobicy.com/jobs/163441-customer-service-agent-korean-0000-am-800am",
-   "source": "Jobicy",
-   "posted": "2026-12-21T01:09:42+00:00"
   }
  ]
 }
