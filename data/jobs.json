@@ -1,16 +1,32 @@
 {
- "updated": "2026-12-28T21:32:48+00:00",
+ "updated": "2026-12-29T18:54:45+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
   "arbeitnow": 8,
-  "jobicy": 25,
+  "jobicy": 18,
   "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
+  {
+   "title": "Founding UI/UX Artist, Unannounced Game",
+   "company": "Supercell",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-121345",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29T15:40:16+00:00"
+  },
+  {
+   "title": "Event Coordinator - Berne",
+   "company": "Fever",
+   "location": "Germany",
+   "url": "https://jobicy.com/jobs/173049-event-coordinator-berne-2",
+   "source": "Jobicy",
+   "posted": "2026-12-29T07:56:51+00:00"
+  },
   {
    "title": "Microsoft Copilot Studio und AI Solutions Consultant (m/w/d)",
    "company": "Skaylink",
@@ -108,14 +124,6 @@
    "posted": "2026-12-27T02:41:23+00:00"
   },
   {
-   "title": "Creative Strategist & Producer (m/f/d)",
-   "company": "praxipal",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364",
-   "source": "Arbeitnow",
-   "posted": "2026-12-26T21:40:12+00:00"
-  },
-  {
    "title": "Lead Data Scientist, Product",
    "company": "Descript",
    "location": "USA",
@@ -156,14 +164,6 @@
    "posted": "2026-12-23T22:47:34+00:00"
   },
   {
-   "title": "QA Engineer",
-   "company": "Zencastr",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/170967-qa-engineer-8",
-   "source": "Jobicy",
-   "posted": "2026-12-23T22:47:32+00:00"
-  },
-  {
    "title": "Senior Product Analyst, Digital Measurement",
    "company": "Rush Street Interactive",
    "location": "Canada, USA",
@@ -194,62 +194,6 @@
    "url": "https://jobicy.com/jobs/170834-senior-strategist-lifestyle-sports-entertainment-us-east-coast-based",
    "source": "Jobicy",
    "posted": "2026-12-23T12:05:51+00:00"
-  },
-  {
-   "title": "Senior Sales Operations Analyst",
-   "company": "Panopto",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/170772-senior-sales-operations-analyst-2",
-   "source": "Jobicy",
-   "posted": "2026-12-23T05:50:08+00:00"
-  },
-  {
-   "title": "Event Marketing Manager, Americas",
-   "company": "Panopto",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/170767-event-marketing-manager-americas",
-   "source": "Jobicy",
-   "posted": "2026-12-23T05:50:01+00:00"
-  },
-  {
-   "title": "Senior Software Engineer, GTM Engineering",
-   "company": "Mattermost",
-   "location": "Canada",
-   "url": "https://jobicy.com/jobs/170556-senior-software-engineer-gtm-engineering",
-   "source": "Jobicy",
-   "posted": "2026-12-23T02:48:35+00:00"
-  },
-  {
-   "title": "Product Marketing Director",
-   "company": "Mattermost",
-   "location": "Canada",
-   "url": "https://jobicy.com/jobs/170541-product-marketing-director-2",
-   "source": "Jobicy",
-   "posted": "2026-12-23T02:46:54+00:00"
-  },
-  {
-   "title": "Senior Product Manager - Audiobooks Format Foundations",
-   "company": "Spotify",
-   "location": "Sweden, UK",
-   "url": "https://jobicy.com/jobs/156179-senior-product-manager-audiobooks-format-foundations",
-   "source": "Jobicy",
-   "posted": "2026-12-22T02:37:40+00:00"
-  },
-  {
-   "title": "Senior User Acquisition Manager, Paid Social Ads",
-   "company": "Ruby Labs",
-   "location": "Europe",
-   "url": "https://jobicy.com/jobs/156150-senior-user-acquisition-manager-paid-social-ads",
-   "source": "Jobicy",
-   "posted": "2026-12-22T02:37:06+00:00"
-  },
-  {
-   "title": "User Acquisition Manager (Meta & SnapChat)",
-   "company": "Ruby Labs",
-   "location": "Europe, Türkiye",
-   "url": "https://jobicy.com/jobs/150980-user-acquisition-manager-meta-snapchat",
-   "source": "Jobicy",
-   "posted": "2026-12-22T02:36:20+00:00"
   }
  ]
 }
