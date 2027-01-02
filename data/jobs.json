@@ -1,23 +1,87 @@
 {
- "updated": "2027-01-01T18:53:37+00:00",
+ "updated": "2027-01-02T17:26:53+00:00",
  "sources": {
   "remotive": 0,
   "themuse": "error: HTTP Error 404: Not Found",
   "arbeitnow": 11,
-  "jobicy": 28,
-  "himalayas": 1,
+  "jobicy": 35,
+  "himalayas": 0,
   "serpapi_google_jobs": 0,
   "adzuna": 0,
   "usajobs": 0
  },
  "jobs": [
   {
-   "title": "CGI Automotive Artist (3Ds Max & V-Ray)",
-   "company": "INDG",
+   "title": "Hydrus - Voice Contributor - Dutch (Netherlands)",
+   "company": "Welo Global",
    "location": "Netherlands",
-   "url": "https://himalayas.app/companies/indg/jobs/cgi-automotive-artist-3ds-max-v-ray?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2027-01-01T16:47:15+00:00"
+   "url": "https://jobicy.com/jobs/174625-hydrus-voice-contributor-dutch-netherlands-2",
+   "source": "Jobicy",
+   "posted": "2027-01-02T10:08:05+00:00"
+  },
+  {
+   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-428523",
+   "source": "Arbeitnow",
+   "posted": "2027-01-02T09:00:51+00:00"
+  },
+  {
+   "title": "Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-32065",
+   "source": "Arbeitnow",
+   "posted": "2027-01-02T09:00:51+00:00"
+  },
+  {
+   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-479298",
+   "source": "Arbeitnow",
+   "posted": "2027-01-02T09:00:51+00:00"
+  },
+  {
+   "title": "Senior Machine Learning Engineer",
+   "company": "SeatGeek",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/174387-senior-machine-learning-engineer-2",
+   "source": "Jobicy",
+   "posted": "2027-01-01T19:55:37+00:00"
+  },
+  {
+   "title": "Senior Fullstack Engineer, FanX AI",
+   "company": "SeatGeek",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/174383-senior-fullstack-engineer-fanx-ai",
+   "source": "Jobicy",
+   "posted": "2027-01-01T19:52:53+00:00"
+  },
+  {
+   "title": "Senior Data Analyst, Supply",
+   "company": "SeatGeek",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/174378-senior-data-analyst-supply",
+   "source": "Jobicy",
+   "posted": "2027-01-01T19:52:47+00:00"
+  },
+  {
+   "title": "International Audio/Video Remote Mandarin/Cantonese Interpreter",
+   "company": "Language Services Associates",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/174315-international-audio-video-remote-mandarin-cantonese-interpreter",
+   "source": "Jobicy",
+   "posted": "2027-01-01T15:56:55+00:00"
+  },
+  {
+   "title": "International Audio/Video Remote Karen and Thai Interpreter",
+   "company": "Language Services Associates",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/174312-international-audio-video-remote-karen-and-thai-interpreter-2",
+   "source": "Jobicy",
+   "posted": "2027-01-01T15:56:50+00:00"
   },
   {
    "title": "Senior Game Producer (Live Games) - Fully Remote",
@@ -66,30 +130,6 @@
    "url": "https://www.arbeitnow.com/jobs/companies/edel/senior-product-manager-horspiele-family-entertainment-hamburg-440104",
    "source": "Arbeitnow",
    "posted": "2026-12-31T21:32:31+00:00"
-  },
-  {
-   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-391673",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31T11:01:31+00:00"
-  },
-  {
-   "title": "Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-403090",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31T11:01:31+00:00"
-  },
-  {
-   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-   "company": "Lionflence",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-217984",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31T11:01:31+00:00"
   },
   {
    "title": "Stage - Assistant(E) Coordination Studio (H/F) - Janvier 2027",
@@ -298,14 +338,6 @@
    "url": "https://jobicy.com/jobs/172056-non-executive-director-cyprus-2",
    "source": "Jobicy",
    "posted": "2026-12-27T02:41:23+00:00"
-  },
-  {
-   "title": "Lead Data Scientist, Product",
-   "company": "Descript",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/171843-lead-data-scientist-product",
-   "source": "Jobicy",
-   "posted": "2026-12-26T13:30:42+00:00"
   }
  ]
 }
